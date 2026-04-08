@@ -1,0 +1,103 @@
+{
+  "common" : {
+    "save" : "Opslaan",
+    "cancel" : "Annuleren",
+    "lastUpdated" : "Laatst bijgewerkt",
+    "add" : "Toevoegen",
+    "domain" : "Domein",
+    "edit" : "Bewerken",
+    "delete" : "Verwijderen",
+    "name" : "Naam",
+    "step" : "Stap {stepNumber}",
+    "proceed" : "Doorgaan",
+    "generate" : "Genereren",
+    "generating" : "Genereren...",
+    "saving" : "Opslaan...",
+    "adding" : "Toevoegen...",
+    "back" : "Terug",
+    "emptyText" : "Oei, wat is het hier leeg!",
+    "noFunnelLookupsFound" : "Zoekopdracht trechter niet gevonden!",
+    "okay" : "Oké",
+    "linking" : "Verbinden...",
+    "linkDomain" : "Linkdomein",
+    "clearSearch" : "Zoekopdracht wissen",
+    "noDomainsFound" : "Geen domeinen gevonden",
+    "emptySearchText" : "Uw zoekopdracht “{searchTerm}” heeft geen domeinen opgeleverd. Probeer het opnieuw."
+  },
+  "header" : {
+    "domains" : "Domeinen",
+    "addNewDomain" : "Nieuw domein toevoegen",
+    "needHelp" : "Hulp nodig bij het configureren van het domein?"
+  },
+  "modals" : {
+    "addDomain" : "Domein toevoegen",
+    "addYourOwnDomain" : "Voeg uw eigen domein toe",
+    "robotsTxtCode" : "Robots.txt code",
+    "needHelpConfiguring" : "Hulp nodig bij het configureren van het hoofddomein?",
+    "watchThisVideo" : "Bekijk deze instructievideo",
+    "addDomainNote" : "Opmerking: zorg voor een A-record dat naar <code>{serverIPAddress}</code> verwijst of een CNAME-record dat naar <code>{cnameRedirectURL}</code> verwijst voor <code>{subDomain}</code> in domein ({rootDomain})",
+    "defaultPage" : "Standaardpagina",
+    "setDefault404" : "Standaard 404-/Foutpagina instellen",
+    "selectDefaultPage" : "Selecteer een pagina voor de hoofd-url",
+    "xmlSiteMap" : "XML-sitemap",
+    "selectFunnelForSiteMap" : "Selecteer de trechters die u aan de XML-sitemap wilt toevoegen",
+    "customXmlSitemap" : "Aangepaste XML-sitemap",
+    "addNew" : "Nieuw toevoegen",
+    "doYouWantToDelete" : "Wilt u {item} verwijderen?",
+    "urlsUpdated" : "Sommige url's in de trechter zijn mogelijk bijgewerkt vanwege dubbele url's.",
+    "xmlSuccessText" : "U hebt nu een XML-site voor gebruik door zoekmachines aangemaakt voor dit domein. Meer informatie vindt u op",
+    "domainAddedSuccessFully" : "Gefeliciteerd! U kunt nu {domainUrl} koppelen met een Product",
+    "linkDomainWithFunnel" : "Linkdomein met trechter",
+    "selectDefaultFunnelStep" : "Stel de standaard trechterstap in",
+    "additionalOptions" : "Aanvullende opties",
+    "redirectModalText" : "Er zijn omleidings-url's gekoppeld aan dit domein. Verwijder de omleidingen voordat u het domein verwijdert.",
+    "takeMeToRedirects" : "Breng mij naar de omleidingspagina",
+    "customPath" : "Aangepast pad",
+    "lastModified" : "Laatst gewijzigd",
+    "defaultPageInfo" : "Specificeer de pagina waar uw bezoekers naartoe worden geleid wanneer ze toegang krijgen tot het hoofdpad van het domein.",
+    "defaultErrorPageInfo" : "Specificeer de pagina waar uw bezoekers naartoe worden geleid wanneer ze een ongeldige url op uw domein proberen te openen.",
+    "customPathDefaultValue" : "test_path?item=123"
+  },
+  "placeHolders" : {
+    "searchForDomain" : "Zoek naar domeinen",
+    "addDomainPlaceHolder" : "www.mijnwebsite.com",
+    "addRobotsTxtCode" : "Voeg robots.txt code toe voor dit domein",
+    "selectErrorPage" : "Selecteer een foutpagina voor de hoofd-url",
+    "selectFunnelForDomain" : "Selecteer trechter voor domein",
+    "selectDefaultFunnelStepForDomain" : "Selecteer de standaard trechterfase voor het domein",
+    "selectErrorPageForDomain" : "Selecteer de standaard 404-/foutpagina voor het domein",
+    "customPathExample" : "test_path?item1234"
+  },
+  "warning" : {
+    "requestInProgress" : "Verzoek in behandeling...",
+    "regexRedirectExists" : "Dit domein wordt omgeleid naar {domain}"
+  },
+  "errors" : {
+    "urlInvalid" : "De URL is ongeldig",
+    "somethingWentWrong" : "Er is iets misgegaan bij het verwijderen van het domein!",
+    "domainNameLimitError" : "De domeinnaam mag niet langer zijn dan 63 tekens!",
+    "domainAlreadyExists" : "Een domein met dezelfde naam bestaat al!",
+    "domainAlreadyExistsInOtherLocation" : "Er bestaat al een domein met dezelfde naam voor een andere account!",
+    "attachDomainFailed" : "Domein koppelen mislukt!",
+    "cNameNotFound" : "Kon geen CNAME/A-record vinden dat {subdomain} naar {cnameRedirectURL}/{serverIPAddress} doorverwijst",
+    "invalidDomain" : "Ongeldig domein!"
+  },
+  "aria" : {
+    "domainsList" : "Lijst met domeinen",
+    "deleteDomainConfirmation" : "Bevestiging domein verwijderen",
+    "modalActions" : "Modal activiteiten",
+    "customXmlSitemapMappings" : "Aangepaste XML-sitemapmappings",
+    "editCustomPath" : "Aangepast pad bewerken",
+    "selectPage" : "Selecteer {pageName}"
+  },
+  "migrations" : {
+    "header" : "Migratie wordt aanbevolen voor dit domein",
+    "listBenefits" : "Hier zijn enkele voordelen:",
+    "benefit1" : "Trechters en websites zijn nu 15% sneller dan voorheen.",
+    "benefit2" : "Betere caching van pagina's, eenvoudige preventie van DDoS-aanvallen.",
+    "benefit3" : "Meer toegevoegde beveiligingsfuncties.",
+    "info" : "Migratie vereist",
+    "button" : "Domein migreren",
+    "setupInstruction" : "Configuratie-instructie"
+  }
+}

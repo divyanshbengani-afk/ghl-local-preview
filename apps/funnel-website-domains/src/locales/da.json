@@ -1,0 +1,103 @@
+{
+  "common" : {
+    "save" : "Gem",
+    "cancel" : "Annuller",
+    "lastUpdated" : "Sidst opdateret",
+    "add" : "Tilføj",
+    "domain" : "Domæne",
+    "edit" : "Rediger",
+    "delete" : "Slet",
+    "name" : "Navn",
+    "step" : "Trin {stepNumber}",
+    "proceed" : "Fortsæt",
+    "generate" : "Generér",
+    "generating" : "Genererer ...",
+    "saving" : "Gemmer ...",
+    "adding" : "Tilføjer...",
+    "back" : "Tilbage",
+    "emptyText" : "Ooh ... det er tomt herinde!",
+    "noFunnelLookupsFound" : "Tragtopslag blev ikke fundet.",
+    "okay" : "Okay",
+    "linking" : "Tilkytter ...",
+    "linkDomain" : "Tilknyt domæne",
+    "clearSearch" : "Ryd søgning",
+    "noDomainsFound" : "Der blev ikke fundet nogen domæner",
+    "emptySearchText" : "Din søgning \"{searchTerm}\" matchede ikke noget domæne. Prøv igen."
+  },
+  "header" : {
+    "domains" : "Domæner",
+    "addNewDomain" : "Tilføj nyt domæne",
+    "needHelp" : "Har du brug for hjælp til at konfigurere domæne?"
+  },
+  "modals" : {
+    "addDomain" : "Tilføj domæne",
+    "addYourOwnDomain" : "Tilføj dit eget domæne",
+    "robotsTxtCode" : "Robots.txt-kode",
+    "needHelpConfiguring" : "Har du brug for hjælp til at konfigurere roddomæne?",
+    "watchThisVideo" : "Se denne instruktionsvideo",
+    "addDomainNote" : "Besked: Sørg for at have enten en A-post, der peger på <code>{serverIPAddress}</code>, eller en CNAME-post, der peger på <code>{cnameRedirectURL}</code> for <code>{subDomain}</code> i domænet ({rootDomain})",
+    "defaultPage" : "Standardside",
+    "setDefault404" : "Indstil standard 404-/fejlside",
+    "selectDefaultPage" : "Vælg en side til rod-URL",
+    "xmlSiteMap" : "XML-sitemap",
+    "selectFunnelForSiteMap" : "Vælg de tragte, du vil inkludere i XML-sitemap",
+    "customXmlSitemap" : "Tilpasset XML-sitemap",
+    "addNew" : "Tilføj ny",
+    "doYouWantToDelete" : "Vil du slette {item}?",
+    "urlsUpdated" : "Nogle af webadresserne i tragten er muligvis blevet opdateret på grund af duplikerede webadresser.",
+    "xmlSuccessText" : "Du har nu oprettet en XML-placering for dette domæne, beregnet til forbrug af søgemaskiner. Du kan finde flere oplysninger på",
+    "domainAddedSuccessFully" : "Tillykke! Du kan nu forbinde {domainUrl} med et Produkt",
+    "linkDomainWithFunnel" : "Tilknyt domæne med tragt",
+    "selectDefaultFunnelStep" : "Indstil standardtrin for tragt",
+    "additionalOptions" : "Yderligere muligheder",
+    "redirectModalText" : "Dette domæne har omdirigeringswebadresser knyttet til sig. Slet omdirigeringerne, før du sletter domænet.",
+    "takeMeToRedirects" : "Tag mig til siden Omdirigeringer",
+    "customPath" : "Brugerdefineret sti",
+    "lastModified" : "Sidst ændret",
+    "defaultPageInfo" : "Angiv den side, som dine besøgende vil blive omdirigeret til, når de får adgang til domænets rodsti.",
+    "defaultErrorPageInfo" : "Angiv den side, som dine besøgende vil blive omdirigeret til, når de får adgang til en ugyldig URL på dit domæne.",
+    "customPathDefaultValue" : "test_path?item=123"
+  },
+  "placeHolders" : {
+    "searchForDomain" : "Søg efter domæner",
+    "addDomainPlaceHolder" : "www.mywebsite.com",
+    "addRobotsTxtCode" : "Tilføj robots.txt-kode for dette domæne",
+    "selectErrorPage" : "Vælg en fejlside som rod-URL",
+    "selectFunnelForDomain" : "Vælg tragt for domæne",
+    "selectDefaultFunnelStepForDomain" : "Vælg standardtragttrin for domæne",
+    "selectErrorPageForDomain" : "Vælg standard 404/fejlside for domæne",
+    "customPathExample" : "test_path?item1234"
+  },
+  "warning" : {
+    "requestInProgress" : "Forespørgsel i gang ...",
+    "regexRedirectExists" : "Dette domæne omdirigeres til {domain}"
+  },
+  "errors" : {
+    "urlInvalid" : "URL ser ud til at være ugyldig",
+    "somethingWentWrong" : "Noget gik galt under sletning af domænet.",
+    "domainNameLimitError" : "Domænenavnet må ikke overstige 63 tegn!",
+    "domainAlreadyExists" : "Der findes allerede et domæne med samme navn.",
+    "domainAlreadyExistsInOtherLocation" : "Der findes allerede et domæne med samme navn på en anden konto.",
+    "attachDomainFailed" : "Tilknytning af domæne mislykkedes!",
+    "cNameNotFound" : "Kunne ikke finde en CNAME/A-registrering, der peger {subdomain} til {cnameRedirectURL}/{serverIPAddress}",
+    "invalidDomain" : "Ugyldigt domæne."
+  },
+  "aria" : {
+    "domainsList" : "Domæneliste",
+    "deleteDomainConfirmation" : "Bekræftelse af Slette af Domæne",
+    "modalActions" : "Modalhandlinger",
+    "customXmlSitemapMappings" : "Tilpasset XML Sitemap-tilknytninger",
+    "editCustomPath" : "Rediger tilpasset sti",
+    "selectPage" : "Vælg {pageName}"
+  },
+  "migrations" : {
+    "header" : "Migrering anbefales for dette domæne",
+    "listBenefits" : "Her er nogle fordele:",
+    "benefit1" : "Tragter og websteder er nu 15 % hurtigere end før.",
+    "benefit2" : "Bedre caching af sider, enkel forebyggelse af DDoS-angreb.",
+    "benefit3" : "Flere ekstra sikkerhedsfunktioner.",
+    "info" : "Migration nødvendig ",
+    "button" : "Migrer domæne",
+    "setupInstruction" : "Opsætningsvejledning"
+  }
+}

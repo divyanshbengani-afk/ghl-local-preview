@@ -1,0 +1,211 @@
+{
+  "aboutStats": "Forstå mere om statistikker",
+  "analyticsDescription": "Spor og analyser ubesværet vigtig statistik med vores webstedsstatistikwidget",
+  "page_view": "Side Visninger",
+  "optin": "in",
+  "sale": "Salg",
+  "optin_conversion_rate": "in Konverteringsrate",
+  "webinar": "Registreringer",
+  "recurring_webinar": "Tilbagevendende",
+  "listOf": "Liste af",
+  "funnel": "Tragter",
+  "step": "Trin",
+  "browsers": "Browsere",
+  "topBrowsers": "De Øverst / Mest populære browsere",
+  "users": "Brugere",
+  "topClientIps": "De mest populære klient-IP'er",
+  "clientIps": "Klient-IP'er",
+  "requests": "Forespørgsler",
+  "statsDataWarning": "Data indsamlet fra {0}. Alle data før denne dato vil blive vist som ukendt",
+  "statsDataWarningTitle": "Vi begyndte at indsamle disse data den {0}",
+  "statsDataWarningSubtext": "Data for datoer før denne dato er ikke inkluderet",
+  "statsDataWarningDate": "28. aug. 2024",
+  "statsDataWarningDateGeo": "24th, Sep, 2025",
+  "statsDataWarningDateExternal": "20. januar 2026",
+  "unknown": "Ukendt person",
+  "topVisitsBy": "Mest populære besøg af",
+  "pageViewsBy": "Sidevisninger efter",
+  "country": "Land",
+  "city": "By",
+  "state": "Stat",
+  "countries": "Lande",
+  "cities": "Byer",
+  "regions": "Stater/provinser",
+  "totalNumberOfVisitors": "Sum antal af besøgende:",
+  "trafficByDeviceType": "Trafik efter enhedstype",
+  "devices": "Enheder",
+  "noOfPublishedBlogSites": "Antal udgivne blogsites",
+  "noOfPublishedPosts": "Antallet af publicerede indlæg",
+  "noOfClicksOnLinks": "Antal klik Til links",
+  "topPerformingBlogPosts": "De bedst præsterende blogindlæg",
+  "deviceBreakdown": "Enhedsfejl",
+  "postVisitsByCategory": "Besøg efter indlæg efter kategori",
+  "authorLinksClicked": "Forfatterlinks blev klikket på",
+  "noOfBlogsImported": "Antal af importerede blogs",
+  "acquisitionData": "Erhvervelsesdata",
+  "activeUsers": "Aktive brugere",
+  "trafficChannel": "Trafikkilde",
+  "trafficSource": "Kilde/Medium",
+  "videoAnalytics": "Oversigt over videoengagement",
+  "videoEngagement": "Videoengagement",
+  "onlyOnDemand": "Kun tilgængelig til on-demand",
+  "sessionAnalytics": "Serieoversigt",
+  "totalRegistrations": "Samlede tilmeldinger",
+  "totalAttendees": "Samlede deltagere",
+  "repeatAttendees": "Gentagne deltagere",
+  "avgAttendance": "Gns. fremmøde",
+  "avgConversion": "Gns. konverteringsprocent",
+  "sessions": "Sessioner",
+  "sessionBreakdown": "Sessionsopdeling",
+  "sessionDate": "Sessionsdato",
+  "registrations": "Registreringer",
+  "attendees": "Deltagere",
+  "converionPercent": "Konvertering %",
+  "deletedSession": "Slettet session",
+  "noFixedTime": "Ingen fast tid",
+  "averageTime": "Gennemsnitstid",
+  "quickDropoffRate": "Afslut før 30 sek.",
+  "minutes": "Min.",
+  "minsSpent": "minutter brugt",
+  "totalSessions": "Sessioner i alt",
+  "averageTimeSpent": "Gennemsnitlig tid brugt",
+  "dropOffSpike": "Frafaldsspids",
+  "videoPlay": "Afspil video",
+  "videoPauses": "Videopauser",
+  "completion": "Afslutning",
+  "numOfUsers": "Antallet af brugere",
+  "videoProgress": "Videoens fremskridt (%)",
+  "total_views": "Visninger i alt",
+  "responses": "Svar",
+  "average_time": "Gennemsnitlig tid",
+  "completion_rate": "Fuldførelsesrate",
+  "qr_scan": "QR-scanninger",
+  "total_page_views": "Samlet antal sidevisninger",
+  "unique_users": "Unikke brugere",
+  "total_form_views": "Samlet antal formularvisninger",
+  "app": {
+    "testBuild": "Test-build"
+  },
+  "aggregate": {
+    "tooltipComparison": "{title} for den valgte tidsperiode sammenlignet med forrige periode.",
+    "infinite": "Uendelig"
+  },
+  "analytics": {
+    "uniqueLabel": "Unik {label}"
+  },
+  "charts": {
+    "visitorTooltip": "{name}: {value} besøgende",
+    "seriesValue": "{name} til {value}",
+    "flagAlt": "{country} flag",
+    "visitors": "Besøgende"
+  },
+  "common": {
+    "analytics": "Analytics",
+    "all": "Alle"
+  },
+  "filters": {
+    "placeholder": {
+      "selectEntity": "Vælg tragt/website"
+    },
+    "types": {
+      "funnels": "Tragter",
+      "websites": "Websites",
+      "qrCodes": "QR-koder",
+      "webinars": "Webinarer",
+      "blogs": "Blogs",
+      "forms": "Formularer",
+      "surveys": "Undersøgelser",
+      "externalAnalytics": "Ekstern sporing"
+    },
+    "shortcuts": {
+      "last7Days": "Sidste 7 dage",
+      "last14Days": "Seneste 14 dage",
+      "last30Days": "Seneste 30 dage",
+      "last60Days": "Sidste 60 dage",
+      "last90Days": "Sidste 90 dage"
+    },
+    "apply": "Anvend",
+    "cancel": "Annuller",
+    "advancedFilter": "Avanceret filter",
+    "clearFilters": "Ryd filtre",
+    "addFilter": "Tilføj filter",
+    "maxFiltersReached": "Maksimalt {0} tilladte filtre. Fjern en for at inkludere flere",
+    "addNestedFilter": "Tilføj indlejret filter",
+    "and": "OG",
+    "or": "ELLER",
+    "removeFilter": "Fjern filtre",
+    "operators": {
+      "is": "Er",
+      "isNot": "Er ikke"
+    },
+    "fields": {
+      "city": "By",
+      "region": "Stat/provins",
+      "country": "Land",
+      "pageId": "Sidetitel",
+      "browser": "Browser",
+      "deviceType": "Enhedstype",
+      "trafficSource": "Kilde/medium",
+      "trafficChannel": "Trafikkilde"
+    },
+    "placeholders": {
+      "selectField": "Vælg felt",
+      "selectOperator": "Vælg operator",
+      "selectValue": "Vælg værdi(er)",
+      "selectPreset": "Vælg forudindstilling"
+    },
+    "validation": {
+      "fieldRequired": "Feltet skal udfyldes",
+      "operatorRequired": "Operator er påkrævet",
+      "valueRequired": "Mindst én værdi er påkrævet"
+    }
+  },
+  "helper": {
+    "safariIos": "Safari iOS"
+  },
+  "media": {
+    "blogImageAlt": "Billede i blogindlæg"
+  },
+  "stats": {
+    "form": {
+      "formName": "Formularens navn",
+      "lastUpdated": "Sidst opdateret"
+    },
+    "qr": {
+      "name": "Navn",
+      "type": "Type",
+      "totalScans": "Scanninger i alt"
+    },
+    "survey": {
+      "surveyName": "Navn på undersøgelse",
+      "slideView": "Glidevisning",
+      "views": "Visninger",
+      "dropOff": "Aflevering"
+    },
+    "externalAnalytics": {
+      "formName": "Formularens navn",
+      "pageName": "Sidenavn",
+      "lastUpdated": "Senest opdateret",
+      "totalResponses": "Samlede svar"
+    }
+  },
+  "allForms": "Alle formularer",
+  "table": {
+    "qrScan": "Scan via QR",
+    "slideViews": "Glide Visninger"
+  },
+  "externalAnalytics": {
+    "filter": "Filtrer",
+    "filterBy": "Filtrer efter",
+    "clear": "Ryd",
+    "forms": "Formularer",
+    "pages": "Sider",
+    "domains": "Domæner",
+    "allForms": "Alle formularer",
+    "allPages": "Alle sider",
+    "allDomains": "Alle domæner",
+    "selectForm": "Vælg formular",
+    "selectPage": "Vælg side",
+    "selectDomain": "Vælg domæne"
+  }
+}

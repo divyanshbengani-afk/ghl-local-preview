@@ -1,0 +1,103 @@
+{
+  "common" : {
+    "save" : "Tallenna",
+    "cancel" : "Peruuta",
+    "lastUpdated" : "Viimeksi päivitetty",
+    "add" : "Lisää",
+    "domain" : "Verkkotunnus",
+    "edit" : "Muokkaa",
+    "delete" : "Poista",
+    "name" : "Nimi",
+    "step" : "Vaihe {stepNumber}",
+    "proceed" : "Jatka",
+    "generate" : "Luo",
+    "generating" : "Luodaan...",
+    "saving" : "Tallennetaan...",
+    "adding" : "Lisätään...",
+    "back" : "Takaisin",
+    "emptyText" : "Oho... täällä on tyhjää!",
+    "noFunnelLookupsFound" : "Suppilohakuja ei löytynyt!",
+    "okay" : "Okei",
+    "linking" : "Linkitetään...",
+    "linkDomain" : "Linkin verkkotunnus",
+    "clearSearch" : "Tyhjennä haku",
+    "noDomainsFound" : "Verkkotunnuksia ei löytynyt",
+    "emptySearchText" : "Haulla ”{searchTerm}” ei löytynyt yhtään verkkotunnusta. Yritä uudelleen."
+  },
+  "header" : {
+    "domains" : "Verkkotunnukset",
+    "addNewDomain" : "Lisää uusi verkkotunnus",
+    "needHelp" : "Tarvitsetko apua verkkotunnuksen määrittämisessä?"
+  },
+  "modals" : {
+    "addDomain" : "Lisää verkkotunnus",
+    "addYourOwnDomain" : "Lisää oma verkkotunnuksesi",
+    "robotsTxtCode" : "Robots.txt-koodi",
+    "needHelpConfiguring" : "Tarvitsetko apua juuriverkkotunnuksen määrittämisessä?",
+    "watchThisVideo" : "Katso tämä ohjevideo",
+    "addDomainNote" : "Huom. Varmista, että sinulla on joko A-tietue, jonka kohteena on <code>{serverIPAddress}</code> tai CNAME-tietue, jonka kohteena on <code>{cnameRedirectURL}</code> aliverkkotunnukselle <code>{subDomain}</code> verkkotunnuksessa ({rootDomain})",
+    "defaultPage" : "Oletussivu",
+    "setDefault404" : "Aseta oletusarvoinen 404-/virhesivu",
+    "selectDefaultPage" : "Valitse juuri-URL-osoitteen sivu",
+    "xmlSiteMap" : "XML-sivustokartta",
+    "selectFunnelForSiteMap" : "Valitse suppilot, jotka haluat lisätä XML-sivustokarttaan",
+    "customXmlSitemap" : "Mukautettu XML-sivustokartta",
+    "addNew" : "Lisää uusi",
+    "doYouWantToDelete" : "Haluatko poistaa kohteen {item}?",
+    "urlsUpdated" : "Jotkin suppilon URL-osoitteista on ehkä päivitetty päällekkäisten URL-osoitteiden vuoksi.",
+    "xmlSuccessText" : "Olet nyt luonut tälle verkkotunnukselle XML-sivuston, joka on tarkoitettu hakukoneiden käyttöön. Lisätietoja:",
+    "domainAddedSuccessFully" : "Onnittelut! Sinä/Te nyt yhdistää tuotteen {domainUrl} Tuote",
+    "linkDomainWithFunnel" : "Linkitä verkkotunnus ja suppilo",
+    "selectDefaultFunnelStep" : "Aseta suppilon oletusvaihe",
+    "additionalOptions" : "Lisäasetukset",
+    "redirectModalText" : "Tähän verkkotunnukseen on linkitetty uudelleenohjauksen URL-osoitteet. Poista uudelleenohjaukset ennen verkkotunnuksen poistamista.",
+    "takeMeToRedirects" : "Siirrä minut Uudelleenohjaukset-sivulle",
+    "customPath" : "Mukautettu polku",
+    "lastModified" : "Viimeksi muokattu",
+    "defaultPageInfo" : "Määritä sivu, jolle vierailijat ohjataan, kun he käyttävät verkkotunnuksen juuripolkua.",
+    "defaultErrorPageInfo" : "Määritä sivu, jolle vierailijat ohjataan, kun he käyttävät verkkotunnuksesi virheellistä URL-osoitetta.",
+    "customPathDefaultValue" : "test_path?item=123"
+  },
+  "placeHolders" : {
+    "searchForDomain" : "Hae verkkotunnuksia",
+    "addDomainPlaceHolder" : "www.mywebsite.com",
+    "addRobotsTxtCode" : "Lisää robots.txt-koodi tälle verkkotunnukselle",
+    "selectErrorPage" : "Valitse virhesivu juuri-URL-osoitteelle",
+    "selectFunnelForDomain" : "Valitse verkkotunnuksen suppilo",
+    "selectDefaultFunnelStepForDomain" : "Valitse verkkotunnuksen suppilon oletusvaihe",
+    "selectErrorPageForDomain" : "Valitse verkkotunnuksen oletusarvoinen 404-/virhesivu",
+    "customPathExample" : "test_path?item1234"
+  },
+  "warning" : {
+    "requestInProgress" : "Pyyntö käynnissä...",
+    "regexRedirectExists" : "Tämä verkkotunnus on uudelleenohjattu osoitteeseen {domain}"
+  },
+  "errors" : {
+    "urlInvalid" : "URL-osoite näyttää virheelliseltä",
+    "somethingWentWrong" : "Jotain meni pieleen verkkotunnuksen poistamisen aikana!",
+    "domainNameLimitError" : "Verkkotunnuksen nimi ei saa ylittää 63 merkkiä!",
+    "domainAlreadyExists" : "Samanniminen verkkotunnus on jo olemassa!",
+    "domainAlreadyExistsInOtherLocation" : "Samanniminen verkkotunnus on jo olemassa toisella tilillä!",
+    "attachDomainFailed" : "Verkkotunnuksen liittäminen epäonnistui!",
+    "cNameNotFound" : "Ei löytynyt CNAME/A-tietuetta, jonka kohteena on {subdomain} osoitteeseen {cnameRedirectURL}/{serverIPAddress}",
+    "invalidDomain" : "Virheellinen verkkotunnus!"
+  },
+  "aria" : {
+    "domainsList" : "Verkkotunnusten luettelo",
+    "deleteDomainConfirmation" : "Poista verkkotunnusten vahvistus",
+    "modalActions" : "Modaalitoiminnot",
+    "customXmlSitemapMappings" : "Mukautetun XML-sivustokartan määritykset",
+    "editCustomPath" : "Muokkaa mukautettua reittiä",
+    "selectPage" : "Valitse {pageName}"
+  },
+  "migrations" : {
+    "header" : "Siirtoa suositellaan tälle verkkotunnukselle",
+    "listBenefits" : "Tässä on joitain etuja:",
+    "benefit1" : "Suppilot ja verkkosivustot ovat nyt 15 % nopeampia kuin ennen.",
+    "benefit2" : "Sivujen parempi välimuistiin tallentaminen, yksinkertainen DDoS-hyökkäysten estäminen.",
+    "benefit3" : "Muita lisättyjä suojausominaisuuksia.",
+    "info" : "Siirto tarvitaan",
+    "button" : "Siirrä verkkotunnus",
+    "setupInstruction" : "Määritysohje"
+  }
+}

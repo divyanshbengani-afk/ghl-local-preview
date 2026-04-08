@@ -1,0 +1,36 @@
+{
+  "files.refactoring.autoSave": true,
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit",
+    "source.fixAll.eslint": "explicit"
+  },
+  "[vue]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "eslint.enable": true,
+  "eslint.useFlatConfig": true,
+  "eslint.options": {
+    "overrideConfigFile": "eslint.config.mjs"
+  },
+  "prettier.requireConfig": true,
+  "volar.disableFormatting": true,
+  "i18n-ally.localesPaths": [
+    "apps/funnel-website/src/locales",
+    "apps/funnel-website-domain-connect/src/locales",
+    "apps/funnel-website-domains/src/locales",
+    "apps/funnel-website-redirect/src/locales",
+    "apps/funnel-website-analytics/src/locales",
+    "apps/domain-reselling",
+    "apps/domain-reselling/src/locales"
+  ],
+  "i18n-ally.keystyle": "nested",
+  "i18n-ally.enabledFrameworks": ["vue", "vue-sfc"]
+}

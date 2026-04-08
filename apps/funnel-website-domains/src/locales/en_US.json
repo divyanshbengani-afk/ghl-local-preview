@@ -1,0 +1,103 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "lastUpdated": "Last Updated",
+    "add": "Add",
+    "domain": "Domain",
+    "edit": "Edit",
+    "delete": "Delete",
+    "name": "Name",
+    "step": "Step {stepNumber}",
+    "proceed": "Proceed",
+    "generate": "Generate",
+    "generating": "Generating...",
+    "saving": "Saving...",
+    "adding": "Adding...",
+    "back": "Back",
+    "emptyText": "Ooh...it's empty in here!",
+    "noFunnelLookupsFound": "Funnel Lookups not found!",
+    "okay": "Okay",
+    "linking": "Linking...",
+    "linkDomain": "Link Domain",
+    "clearSearch": "Clear search",
+    "noDomainsFound": "No domains found",
+    "emptySearchText": "Your search “{searchTerm}” did not match any Domain. Please try again."
+  },
+  "header": {
+    "domains": "Domains",
+    "addNewDomain": "Add New Domain",
+    "needHelp": "Need Help configuring domain?"
+  },
+  "modals": {
+    "addDomain": "Add Domain",
+    "addYourOwnDomain": "Add your own domain",
+    "robotsTxtCode": "Robots.txt code",
+    "needHelpConfiguring": "Need Help configuring root domain?",
+    "watchThisVideo": "Watch this How-To Video",
+    "addDomainNote": "Note: Please make sure to have either an A record pointing to <code>{serverIPAddress}</code> or a CNAME record pointing to <code>{cnameRedirectURL}</code> for <code>{subDomain}</code> in domain ({rootDomain})",
+    "defaultPage": "Default Page",
+    "setDefault404": "Set default 404/Error Page",
+    "selectDefaultPage": "Select a page for root URL",
+    "xmlSiteMap": "XML sitemap",
+    "selectFunnelForSiteMap": "Select the funnels you want to add to XML sitemap",
+    "customXmlSitemap": "Custom XML sitemap",
+    "addNew": "Add new",
+    "doYouWantToDelete": "Do you want to delete {item}?",
+    "urlsUpdated": "Some of the URLs in the funnel might have been updated due to duplicate urls.",
+    "xmlSuccessText": "You have now created XML Site for this domain, Meant for consumption by search engines. You can find more information on",
+    "domainAddedSuccessFully": "Congratulations! You can now connect {domainUrl} with a Product",
+    "linkDomainWithFunnel": "Link domain with funnel",
+    "selectDefaultFunnelStep": "Set default funnel step",
+    "additionalOptions": "Additional options",
+    "redirectModalText": "This domain has redirect urls linked to it. Please delete the redirects before deleting the domain.",
+    "takeMeToRedirects": "Take me to Redirects page",
+    "customPath": "Custom Path",
+    "lastModified": "Last modified",
+    "defaultPageInfo": "Specify the page to which your visitors will be redirected when they access the root path of the domain.",
+    "defaultErrorPageInfo": "Specify the page to which your visitors will be redirected when they access an invalid URL on your domain.",
+    "customPathDefaultValue": "test_path?item=123"
+  },
+  "placeHolders": {
+    "searchForDomain": "Search for domains",
+    "addDomainPlaceHolder": "www.mywebsite.com",
+    "addRobotsTxtCode": "Add robots.txt code for this domain",
+    "selectErrorPage": "Select a error page for root URL",
+    "selectFunnelForDomain": "Select Funnel for Domain",
+    "selectDefaultFunnelStepForDomain": "Select default funnel step for Domain",
+    "selectErrorPageForDomain": "Select default 404/Error Page for Domain",
+    "customPathExample": "test_path?item1234"
+  },
+  "warning": {
+    "requestInProgress": "Request in Progress...",
+    "regexRedirectExists": "This domain is redirected to {domain}"
+  },
+  "errors": {
+    "urlInvalid": "URL seems invalid",
+    "somethingWentWrong": "Something went wrong while deleting domain!",
+    "domainNameLimitError": "Domain name cannot exceed 63 characters!",
+    "domainAlreadyExists": "Domain with same name already exists!",
+    "domainAlreadyExistsInOtherLocation": "Domain with same name already exists with other account!",
+    "attachDomainFailed": "Attach domain Failed!",
+    "cNameNotFound": "Couldn't find a CNAME/A record pointing {subdomain} to {cnameRedirectURL}/{serverIPAddress}",
+    "invalidDomain": "Invalid domain!"
+  },
+  "aria": {
+    "domainsList": "Domains list",
+    "deleteDomainConfirmation": "Delete domain confirmation",
+    "modalActions": "Modal actions",
+    "customXmlSitemapMappings": "Custom XML sitemap mappings",
+    "editCustomPath": "Edit custom path",
+    "selectPage": "Select {pageName}"
+  },
+  "migrations": {
+    "header": "Migration is recommended for this domain",
+    "listBenefits": "Here are some benefits:",
+    "benefit1": "Funnels & websites are now 15% faster than before.",
+    "benefit2": "Better caching of pages, easy prevention of DDoS attacks.",
+    "benefit3": "More added security features.",
+    "info": "Migration needed",
+    "button": "Migrate domain",
+    "setupInstruction": "Setup instruction"
+  }
+}

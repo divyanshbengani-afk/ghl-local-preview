@@ -1,0 +1,103 @@
+{
+  "common" : {
+    "save" : "Salva",
+    "cancel" : "Annulla",
+    "lastUpdated" : "Ultimo aggiornamento",
+    "add" : "Aggiungi",
+    "domain" : "Dominio",
+    "edit" : "Modifica",
+    "delete" : "Elimina",
+    "name" : "Nome",
+    "step" : "Passaggio {stepNumber}",
+    "proceed" : "Procedi",
+    "generate" : "Genera",
+    "generating" : "Generazione in corso...",
+    "saving" : "Salvataggio in corso...",
+    "adding" : "Aggiunta in corso...",
+    "back" : "Indietro",
+    "emptyText" : "Oh... non c'è nulla qui dentro!",
+    "noFunnelLookupsFound" : "Ricerche funnel non trovate!",
+    "okay" : "Ok",
+    "linking" : "Collegamento in corso...",
+    "linkDomain" : "Dominio del link",
+    "clearSearch" : "Cancella ricerca",
+    "noDomainsFound" : "Nessun dominio trovato",
+    "emptySearchText" : "La tua ricerca \"{searchTerm}\" non ha trovato alcun dominio. Riprova."
+  },
+  "header" : {
+    "domains" : "Domini",
+    "addNewDomain" : "Aggiungi nuovo dominio",
+    "needHelp" : "Hai bisogno di aiuto per configurare il dominio?"
+  },
+  "modals" : {
+    "addDomain" : "Aggiungi dominio",
+    "addYourOwnDomain" : "Aggiungi il tuo dominio",
+    "robotsTxtCode" : "Codice Robots.txt",
+    "needHelpConfiguring" : "Ha bisogno di aiuto per configurare il dominio principale?",
+    "watchThisVideo" : "Guarda questo video tutorial",
+    "addDomainNote" : "Nota: assicurati di avere un record A che punti a <code>{serverIPAddress}</code> o un record CNAME che punti a <code>{cnameRedirectURL}</code> per <code>{subDomain}</code> nel dominio ({rootDomain})",
+    "defaultPage" : "Pagina predefinita",
+    "setDefault404" : "Imposta la pagina predefinita di errore/404",
+    "selectDefaultPage" : "Seleziona una pagina per l'URL principale",
+    "xmlSiteMap" : "Sitemap XML",
+    "selectFunnelForSiteMap" : "Seleziona i funnel che vuoi aggiungere alla Sitemap XML",
+    "customXmlSitemap" : "Sitemap XML personalizzata",
+    "addNew" : "Aggiungi nuovo",
+    "doYouWantToDelete" : "Vuoi eliminare l'elemento {item}?",
+    "urlsUpdated" : "Alcuni URL nel funnel potrebbero essere stati aggiornati a causa di URL duplicati.",
+    "xmlSuccessText" : "Ora hai creato un sito XML per questo dominio, destinato all'uso da parte dei motori di ricerca. Puoi scoprire maggiori dettagli su",
+    "domainAddedSuccessFully" : "Congratulazioni! ora Tu collegare {domainUrl} con un Prodotto",
+    "linkDomainWithFunnel" : "Collega il dominio al funnel",
+    "selectDefaultFunnelStep" : "Imposta il passaggio del funnel predefinito",
+    "additionalOptions" : "Opzioni aggiuntive",
+    "redirectModalText" : "A questo dominio sono collegati URL di reindirizzamento. Elimina i reindirizzamenti prima di eliminare il dominio.",
+    "takeMeToRedirects" : "Portami alla pagina dei reindirizzamenti",
+    "customPath" : "Percorso personalizzato",
+    "lastModified" : "Ultima modifica",
+    "defaultPageInfo" : "Specifica la pagina a cui verranno reindirizzati i tuoi visitatori quando accedono al percorso principale del dominio.",
+    "defaultErrorPageInfo" : "Specifica la pagina a cui verranno reindirizzati i tuoi visitatori quando accedono a un URL non valido sul tuo dominio.",
+    "customPathDefaultValue" : "test_path?item=123"
+  },
+  "placeHolders" : {
+    "searchForDomain" : "Cerca domini",
+    "addDomainPlaceHolder" : "www.miosito.com",
+    "addRobotsTxtCode" : "Aggiungi codice robots.txt per questo dominio",
+    "selectErrorPage" : "Seleziona una pagina di errore per l'URL principale",
+    "selectFunnelForDomain" : "Seleziona funnel per il dominio",
+    "selectDefaultFunnelStepForDomain" : "Seleziona il passaggio del funnel predefinito per il dominio",
+    "selectErrorPageForDomain" : "Seleziona la pagina predefinita di errore/404 per il dominio",
+    "customPathExample" : "test_path?item1234"
+  },
+  "warning" : {
+    "requestInProgress" : "Richiesta in corso...",
+    "regexRedirectExists" : "Questo dominio viene reindirizzato a {domain}"
+  },
+  "errors" : {
+    "urlInvalid" : "L'URL non sembra valido",
+    "somethingWentWrong" : "Si è verificato un errore durante l'eliminazione del dominio!",
+    "domainNameLimitError" : "Il nome di dominio non può superare i 63 caratteri!",
+    "domainAlreadyExists" : "Esiste già un dominio con lo stesso nome!",
+    "domainAlreadyExistsInOtherLocation" : "Un dominio con lo stesso nome esiste già con un altro account!",
+    "attachDomainFailed" : "Collegamento del dominio non riuscito!",
+    "cNameNotFound" : "Impossibile trovare un record CNAME/A che punti da {subdomain} a {cnameRedirectURL}/{serverIPAddress}",
+    "invalidDomain" : "Dominio non valido!"
+  },
+  "aria" : {
+    "domainsList" : "Elenco domini",
+    "deleteDomainConfirmation" : "Conferma eliminazione dominio",
+    "modalActions" : "Azioni modali",
+    "customXmlSitemapMappings" : "Mappature Sitemap XML personalizzate",
+    "editCustomPath" : "Modifica percorso personalizzato",
+    "selectPage" : "Seleziona {pageName}"
+  },
+  "migrations" : {
+    "header" : "Si consiglia la migrazione per questo dominio",
+    "listBenefits" : "Ecco alcuni vantaggi:",
+    "benefit1" : "I funnel e i siti web sono ora il 15% più veloci rispetto a prima.",
+    "benefit2" : "Migliore memorizzazione nella cache delle pagine, facile prevenzione degli attacchi DDoS.",
+    "benefit3" : "Più funzionalità di sicurezza aggiuntive.",
+    "info" : "È necessaria una migrazione",
+    "button" : "Migra dominio",
+    "setupInstruction" : "Istruzioni di configurazione"
+  }
+}

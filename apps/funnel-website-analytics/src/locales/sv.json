@@ -1,0 +1,211 @@
+{
+  "aboutStats": "Förstå mer om statistik",
+  "analyticsDescription": "Spåra och analysera viktiga mätvärden enkelt med vårt analysverktyg för webbplatser",
+  "page_view": "Sida Visningar",
+  "optin": "Opt-in",
+  "sale": "Försäljning",
+  "optin_conversion_rate": "Konverteringsfrekvens för opt-in",
+  "webinar": "Registreringar",
+  "recurring_webinar": "Återkommande",
+  "listOf": "Lista av",
+  "funnel": "Trattar",
+  "step": "Steg",
+  "browsers": "Webbläsare",
+  "topBrowsers": "Högsta",
+  "users": "Användare",
+  "topClientIps": "Främsta kunders IP-adresser",
+  "clientIps": "Klient-IP-adresser",
+  "requests": "Förfrågningar",
+  "statsDataWarning": "Data har samlats in från {0}. Alla data före detta datum visas som okänd",
+  "statsDataWarningTitle": "Vi började samla in dessa data den {0}",
+  "statsDataWarningSubtext": "Data för datum före detta är inte inkluderade",
+  "statsDataWarningDate": "28 aug 2024",
+  "statsDataWarningDateGeo": "24th, Sep, 2025",
+  "statsDataWarningDateExternal": "20 januari 2026",
+  "unknown": "Okänd",
+  "topVisitsBy": "Högsta besök via",
+  "pageViewsBy": "Sidvisningar av",
+  "country": "Land",
+  "city": "Stad",
+  "state": "Delstat",
+  "countries": "Länder",
+  "cities": "Städer",
+  "regions": "Delstater/provinser",
+  "totalNumberOfVisitors": "Totalt siffra av besökare:",
+  "trafficByDeviceType": "Trafik via enhetstyp",
+  "devices": "Enheter",
+  "noOfPublishedBlogSites": "Antal publicerade bloggsajter",
+  "noOfPublishedPosts": "Antal Publicerad inlägg",
+  "noOfClicksOnLinks": "Antal klick på länkar",
+  "topPerformingBlogPosts": "Bäst presterande blogginlägg",
+  "deviceBreakdown": "Enhetens sammanbrott",
+  "postVisitsByCategory": "Dela besök via kategorier",
+  "authorLinksClicked": "Redigerare länkar klickade",
+  "noOfBlogsImported": "Antal importerade bloggar",
+  "acquisitionData": "Förvärvsdata",
+  "activeUsers": "Aktiva användare",
+  "trafficChannel": "Trafikkanal",
+  "trafficSource": "Källa/Medium",
+  "videoAnalytics": "Översikt över videoengagemang",
+  "videoEngagement": "Videoengagemang",
+  "onlyOnDemand": "Endast tillgänglig för efterfrågan",
+  "sessionAnalytics": "Översikt över serien",
+  "totalRegistrations": "Totalt antal registreringar",
+  "totalAttendees": "Totalt antal deltagare",
+  "repeatAttendees": "Återkommande deltagare",
+  "avgAttendance": "Genomsnittlig närvaro",
+  "avgConversion": "Genomsnittlig konverteringsprocent",
+  "sessions": "Sessioner",
+  "sessionBreakdown": "Sessionens uppdelning",
+  "sessionDate": "Sessionsdatum",
+  "registrations": "Registreringar",
+  "attendees": "Deltagare",
+  "converionPercent": "Konvertering %",
+  "deletedSession": "Borttagen session",
+  "noFixedTime": "Ingen fast tid",
+  "averageTime": "Genomsnittlig tid",
+  "quickDropoffRate": "Avsluta inom 30 sekunder",
+  "minutes": "Min",
+  "minsSpent": "spenderade minuter",
+  "totalSessions": "Totalt antal sessioner",
+  "averageTimeSpent": "Genomsnittlig tid",
+  "dropOffSpike": "Avhoppstopp",
+  "videoPlay": "Videouppspelning",
+  "videoPauses": "Videon pausas",
+  "completion": "Slutförande",
+  "numOfUsers": "Antal användare",
+  "videoProgress": "Videoframsteg (%)",
+  "total_views": "Totalt antal visningar",
+  "responses": "Svar",
+  "average_time": "Genomsnittlig tid",
+  "completion_rate": "Slutförandegrad",
+  "qr_scan": "QR-skanningar",
+  "total_page_views": "Totalt antal sidvisningar",
+  "unique_users": "Unika användare",
+  "total_form_views": "Totalt antal formulärvisningar",
+  "app": {
+    "testBuild": "Testversion"
+  },
+  "aggregate": {
+    "tooltipComparison": "{title} för den Markerad Vecka jämfört med TIDIGARE timme.",
+    "infinite": "Oändlig"
+  },
+  "analytics": {
+    "uniqueLabel": "Unik {label}"
+  },
+  "charts": {
+    "visitorTooltip": "{name}: {value} besökare",
+    "seriesValue": "{name}: {value}",
+    "flagAlt": "{country} flagga",
+    "visitors": "Besökare"
+  },
+  "common": {
+    "analytics": "Analytics",
+    "all": "Alla"
+  },
+  "filters": {
+    "placeholder": {
+      "selectEntity": "Klicka tratt/Webbplats"
+    },
+    "types": {
+      "funnels": "Trattar",
+      "websites": "Webbplatser",
+      "qrCodes": "QR-koder",
+      "webinars": "Webbseminarier",
+      "blogs": "Bloggar",
+      "forms": "Formulär",
+      "surveys": "Undersökningar",
+      "externalAnalytics": "Extern spårning"
+    },
+    "shortcuts": {
+      "last7Days": "Senaste 7 dagarna",
+      "last14Days": "Senaste 14 dagarna",
+      "last30Days": "Senaste 30 dagarna",
+      "last60Days": "Senaste 60 dagarna",
+      "last90Days": "Senaste 90 dagarna"
+    },
+    "apply": "Tillämpa",
+    "cancel": "Avbryt",
+    "advancedFilter": "Avancerat filter",
+    "clearFilters": "Rensa filter",
+    "addFilter": "Lägg till filter",
+    "maxFiltersReached": "Högst {0} filer tillåtna. Ta bort ett för att lägga till fler.",
+    "addNestedFilter": "Lägg till kapslat filter",
+    "and": "OCH",
+    "or": "ELLER",
+    "removeFilter": "Ta bort filter",
+    "operators": {
+      "is": "Är",
+      "isNot": "Är inte"
+    },
+    "fields": {
+      "city": "Stad",
+      "region": "Delstat/provins",
+      "country": "Land",
+      "pageId": "Sidans titel",
+      "browser": "Webbläsare",
+      "deviceType": "Enhetstyp",
+      "trafficSource": "Source/Medium",
+      "trafficChannel": "Trafikkälla"
+    },
+    "placeholders": {
+      "selectField": "Välj fält",
+      "selectOperator": "Välj operatör",
+      "selectValue": "Välj värde(n)",
+      "selectPreset": "Välj förinställning"
+    },
+    "validation": {
+      "fieldRequired": "Fältet är obligatoriskt",
+      "operatorRequired": "Operatör krävs",
+      "valueRequired": "Minst ett värde krävs"
+    }
+  },
+  "helper": {
+    "safariIos": "Safari iOS"
+  },
+  "media": {
+    "blogImageAlt": "Blogginläggets bild"
+  },
+  "stats": {
+    "form": {
+      "formName": "Formulärnamn",
+      "lastUpdated": "Senast uppdaterad"
+    },
+    "qr": {
+      "name": "Namn",
+      "type": "Typ",
+      "totalScans": "Totalt antal skanningar"
+    },
+    "survey": {
+      "surveyName": "Undersökningsnamn",
+      "slideView": "Bildvy",
+      "views": "Visningar",
+      "dropOff": "Avlämning"
+    },
+    "externalAnalytics": {
+      "formName": "Formulärnamn",
+      "pageName": "Sidnamn",
+      "lastUpdated": "Senast uppdaterad",
+      "totalResponses": "Totalt antal svar"
+    }
+  },
+  "allForms": "Alla formulär",
+  "table": {
+    "qrScan": "Skanna med QR-kod",
+    "slideViews": "Skjut Visningar"
+  },
+  "externalAnalytics": {
+    "filter": "Filter",
+    "filterBy": "Filtrera efter",
+    "clear": "Rensa",
+    "forms": "Formulär",
+    "pages": "Sidor",
+    "domains": "Domäner",
+    "allForms": "Alla formulär",
+    "allPages": "Alla sidor",
+    "allDomains": "Alla domäner",
+    "selectForm": "Välj formulär",
+    "selectPage": "Välj sida",
+    "selectDomain": "Välj domän"
+  }
+}

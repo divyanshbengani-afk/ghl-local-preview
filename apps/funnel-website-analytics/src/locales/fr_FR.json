@@ -1,0 +1,211 @@
+{
+  "aboutStats": "En savoir plus sur les statistiques",
+  "analyticsDescription": "Suivez et analysez facilement les statistiques clés grâce à notre outil d'analyse des sites.",
+  "page_view": "page vues",
+  "optin": "in",
+  "sale": "ventes",
+  "optin_conversion_rate": "Inscriptionsin le taux de conversion",
+  "webinar": "Inscriptions",
+  "recurring_webinar": "récurrent",
+  "listOf": "liste de",
+  "funnel": "entonnoirs",
+  "step": "Étapes",
+  "browsers": "navigateurs",
+  "topBrowsers": "haut navigateurs",
+  "users": "Utilisateurs",
+  "topClientIps": "Adresses IP des meilleurs clients",
+  "clientIps": "Adresses IP des clients",
+  "requests": "demandes",
+  "statsDataWarning": "Données collectées depuis {0}. Toutes les données antérieures à cette date seront affichées comme inconnues",
+  "statsDataWarningTitle": "Nous avons commencé à collecter ces données le {0}",
+  "statsDataWarningSubtext": "Les données pour les dates antérieures à cela ne sont pas incluses.",
+  "statsDataWarningDate": "28 août 2024",
+  "statsDataWarningDateGeo": "24th, Sep, 2025",
+  "statsDataWarningDateExternal": "20 janvier 2026",
+  "unknown": "Inconnu",
+  "topVisitsBy": "Visites principales via",
+  "pageViewsBy": "Pages vues par",
+  "country": "Pays",
+  "city": "Ville",
+  "state": "État",
+  "countries": "pays",
+  "cities": "Villes",
+  "regions": "États / Provinces",
+  "totalNumberOfVisitors": "nombre total de visiteurs :",
+  "trafficByDeviceType": "Trafic via saisir d'appareil",
+  "devices": "appareils",
+  "noOfPublishedBlogSites": "Nombre de sites de blogs publiés",
+  "noOfPublishedPosts": "Nombre de publications publiées",
+  "noOfClicksOnLinks": "Nombre de clics activé les liens",
+  "topPerformingBlogPosts": "Articles de blogue les plus performants",
+  "deviceBreakdown": "Répartition par appareil",
+  "postVisitsByCategory": "Partager les visites via catégories",
+  "authorLinksClicked": "Liens d’éditeur cliqués",
+  "noOfBlogsImported": "Nombre de blogs importés",
+  "acquisitionData": "Données d'acquisition",
+  "activeUsers": "Utilisateurs actifs",
+  "trafficChannel": "Canal de trafic",
+  "trafficSource": "Source/Moyen",
+  "videoAnalytics": "Vue d'ensemble de l'engagement vidéo",
+  "videoEngagement": "Engagement vidéo",
+  "onlyOnDemand": "Disponible uniquement activé demande",
+  "sessionAnalytics": "Vue d'ensemble de la série",
+  "totalRegistrations": "Total des inscriptions",
+  "totalAttendees": "Nombre total de participants",
+  "repeatAttendees": "Participants récurrents",
+  "avgAttendance": "Participation moyenne",
+  "avgConversion": "Pourcentage moyen de conversion",
+  "sessions": "Sessions",
+  "sessionBreakdown": "Répartition des sessions",
+  "sessionDate": "Date de session",
+  "registrations": "Inscriptions",
+  "attendees": "Participants",
+  "converionPercent": "Pourcentage de conversion",
+  "deletedSession": "Session supprimée",
+  "noFixedTime": "Pas de temps fixe",
+  "averageTime": "Temps moyen",
+  "quickDropoffRate": "Quitter avant 30 secondes",
+  "minutes": "Minutes",
+  "minsSpent": "min passées",
+  "totalSessions": "Total des sessions",
+  "averageTimeSpent": "Temps moyen passé",
+  "dropOffSpike": "Pic de décrochage",
+  "videoPlay": "Lecture vidéo",
+  "videoPauses": "Mises en pause de la vidéo",
+  "completion": "Achèvement",
+  "numOfUsers": "Nombre d'utilisateurs",
+  "videoProgress": "Progression de la vidéo (%)",
+  "total_views": "Nombre total de vues",
+  "responses": "Réponses",
+  "average_time": "Temps moyen",
+  "completion_rate": "Taux d'achèvement",
+  "qr_scan": "Scans de QR",
+  "total_page_views": "Nombre total de vues de la page",
+  "unique_users": "Utilisateurs uniques",
+  "total_form_views": "Nombre total de vues du formulaire",
+  "app": {
+    "testBuild": "Version de test"
+  },
+  "aggregate": {
+    "tooltipComparison": "{title} pour la Semaine sélectionnée contre l'heure passée.",
+    "infinite": "Infini"
+  },
+  "analytics": {
+    "uniqueLabel": "Unique {label}"
+  },
+  "charts": {
+    "visitorTooltip": "{name}: {value} visiteurs",
+    "seriesValue": "{name}: {value}",
+    "flagAlt": "Indicateur {country}",
+    "visitors": "Visiteurs"
+  },
+  "common": {
+    "analytics": "Analytique",
+    "all": "Tout"
+  },
+  "filters": {
+    "placeholder": {
+      "selectEntity": "Sélectionnez un entonnoir/un site web"
+    },
+    "types": {
+      "funnels": "Entonnoirs",
+      "websites": "Sites web",
+      "qrCodes": "Codes QR",
+      "webinars": "Webinaires",
+      "blogs": "Blogs",
+      "forms": "Formulaires",
+      "surveys": "Sondages",
+      "externalAnalytics": "Suivi externe"
+    },
+    "shortcuts": {
+      "last7Days": "7 derniers jours",
+      "last14Days": "Les 14 derniers jours",
+      "last30Days": "Dernier mois",
+      "last60Days": "Les 60 derniers jours",
+      "last90Days": "90 derniers jours"
+    },
+    "apply": "Appliquer",
+    "cancel": "Annuler",
+    "advancedFilter": "Filtre avancé",
+    "clearFilters": "Effacer les filtres",
+    "addFilter": "Ajouter un filtre",
+    "maxFiltersReached": "{0} filtres maximum autorisés. Supprimez-en un pour en inclure davantage.",
+    "addNestedFilter": "Ajouter un filtre imbriqué",
+    "and": "ET",
+    "or": "OU",
+    "removeFilter": "Effacer le filtre",
+    "operators": {
+      "is": "Est",
+      "isNot": "N'est pas"
+    },
+    "fields": {
+      "city": "Ville",
+      "region": "État/Province",
+      "country": "Pays",
+      "pageId": "Titre de page",
+      "browser": "Navigateur",
+      "deviceType": "Type d'appareil",
+      "trafficSource": "Source/médium",
+      "trafficChannel": "Source de trafic"
+    },
+    "placeholders": {
+      "selectField": "Sélectionnez un champ",
+      "selectOperator": "Sélectionnez un opérateur",
+      "selectValue": "Sélectionnez une ou plusieurs valeurs",
+      "selectPreset": "Sélectionner le préréglage"
+    },
+    "validation": {
+      "fieldRequired": "Le champ est obligatoire",
+      "operatorRequired": "L'opérateur est obligatoire",
+      "valueRequired": "Au moins une valeur est requise"
+    }
+  },
+  "helper": {
+    "safariIos": "Safari iOS"
+  },
+  "media": {
+    "blogImageAlt": "Photo de l'article de blog"
+  },
+  "stats": {
+    "form": {
+      "formName": "Nom du formulaire",
+      "lastUpdated": "Dernière mise à jour"
+    },
+    "qr": {
+      "name": "Nom",
+      "type": "Type",
+      "totalScans": "Nombre total de scans"
+    },
+    "survey": {
+      "surveyName": "Nom du sondage",
+      "slideView": "glisser afficher",
+      "views": "Vues",
+      "dropOff": "Dépôt"
+    },
+    "externalAnalytics": {
+      "formName": "Nom du formulaire",
+      "pageName": "Nom de la page",
+      "lastUpdated": "Dernière mise à jour",
+      "totalResponses": "Nombre total de réponses"
+    }
+  },
+  "allForms": "Tous les formulaires",
+  "table": {
+    "qrScan": "Scannez via QR",
+    "slideViews": "Vues des diapositives"
+  },
+  "externalAnalytics": {
+    "filter": "Filtrer",
+    "filterBy": "Filtrer par",
+    "clear": "Effacer",
+    "forms": "Formulaires",
+    "pages": "Pages",
+    "domains": "Domaines",
+    "allForms": "Tous les formulaires",
+    "allPages": "pages",
+    "allDomains": "Tous les domaines",
+    "selectForm": "Sélectionner un formulaire",
+    "selectPage": "Sélectionner la page",
+    "selectDomain": "Sélectionner un domaine"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "common" : {
+    "save" : "Salvar",
+    "cancel" : "Cancelar",
+    "lastUpdated" : "Última atualização",
+    "add" : "Adicionar",
+    "domain" : "Domínio",
+    "edit" : "Editar",
+    "delete" : "Excluir",
+    "name" : "Nome",
+    "step" : "Etapa {stepNumber}",
+    "proceed" : "Prosseguir",
+    "generate" : "Gerar",
+    "generating" : "Gerando...",
+    "saving" : "Salvando...",
+    "adding" : "Adicionando...",
+    "back" : "Voltar",
+    "emptyText" : "Ops... está vazio aqui!",
+    "noFunnelLookupsFound" : "Pesquisas de funil não encontradas!",
+    "okay" : "OK",
+    "linking" : "Vinculando...",
+    "linkDomain" : "Domínio do link",
+    "clearSearch" : "Limpar pesquisa",
+    "noDomainsFound" : "Nenhum domínio encontrado",
+    "emptySearchText" : "Sua pesquisa “{searchTerm}” não correspondeu a nenhum domínio. Tente novamente."
+  },
+  "header" : {
+    "domains" : "Domínios",
+    "addNewDomain" : "Adicionar novo domínio",
+    "needHelp" : "Precisa de ajuda para configurar o domínio?"
+  },
+  "modals" : {
+    "addDomain" : "Adicionar domínio",
+    "addYourOwnDomain" : "Adicione seu próprio domínio",
+    "robotsTxtCode" : "Código Robots.txt",
+    "needHelpConfiguring" : "Precisa de ajuda para configurar o domínio raiz?",
+    "watchThisVideo" : "Assista a este vídeo de instruções",
+    "addDomainNote" : "Mensagem: certifique-se de ter um Registro A apontando para <code>{serverIPAddress}</code> ou um registro CNAME apontando para <code>{cnameRedirectURL}</code> para <code>{subDomain}</code> no domínio ({rootDomain})",
+    "defaultPage" : "Página padrão",
+    "setDefault404" : "Definir página de erro 404 padrão",
+    "selectDefaultPage" : "Selecione uma página para URL raiz",
+    "xmlSiteMap" : "Mapa do site XML",
+    "selectFunnelForSiteMap" : "Selecione os funis que você deseja adicionar ao mapa do site XML",
+    "customXmlSitemap" : "Mapa do site XML personalizado",
+    "addNew" : "Adicionar novo",
+    "doYouWantToDelete" : "Você deseja excluir {item}?",
+    "urlsUpdated" : "Alguns dos URLs no funil podem ter sido atualizados devido a URLs duplicados.",
+    "xmlSuccessText" : "Você criou agora um site XML para este domínio, destinado ao consumo pelos mecanismos de pesquisa. Você pode encontrar mais informações em",
+    "domainAddedSuccessFully" : "Parabéns! agora Você pode conectar {domainUrl} a um Produto",
+    "linkDomainWithFunnel" : "Vincular domínio do link com funil",
+    "selectDefaultFunnelStep" : "Definir etapa padrão do funil",
+    "additionalOptions" : "Opções adicionais",
+    "redirectModalText" : "Este domínio tem URLs de redirecionamento vinculados a ele. Exclua os redirecionamentos antes de excluir o domínio.",
+    "takeMeToRedirects" : "Leve-me para a página de redirecionamentos",
+    "customPath" : "Caminho Personalizado",
+    "lastModified" : "Última modificação",
+    "defaultPageInfo" : "Especifique a página para a qual seus visitantes serão redirecionados quando acessarem o caminho raiz do domínio.",
+    "defaultErrorPageInfo" : "Especifique a página para a qual seus visitantes serão redirecionados quando acessarem um URL inválido em seu domínio.",
+    "customPathDefaultValue" : "test_path?item=123"
+  },
+  "placeHolders" : {
+    "searchForDomain" : "Pesquisar domínios",
+    "addDomainPlaceHolder" : "www.mywebsite.com",
+    "addRobotsTxtCode" : "Adicione o código robots.txt para este domínio",
+    "selectErrorPage" : "Selecione uma página de erro para URL raiz",
+    "selectFunnelForDomain" : "Selecione o funil para o domínio",
+    "selectDefaultFunnelStepForDomain" : "Selecione a etapa de funil padrão para o domínio",
+    "selectErrorPageForDomain" : "Selecione a página de erro 404 padrão para o domínio",
+    "customPathExample" : "test_path?item1234"
+  },
+  "warning" : {
+    "requestInProgress" : "Solicitação em andamento...",
+    "regexRedirectExists" : "Este domínio é redirecionado para {domain}"
+  },
+  "errors" : {
+    "urlInvalid" : "O URL parece inválido",
+    "somethingWentWrong" : "Algo deu errado ao excluir o domínio!",
+    "domainNameLimitError" : "O nome do domínio não pode exceder 63 caracteres!",
+    "domainAlreadyExists" : "Já existe um domínio com o mesmo nome!",
+    "domainAlreadyExistsInOtherLocation" : "Já existe um domínio com o mesmo nome em outra conta!",
+    "attachDomainFailed" : "Falha ao anexar domínio!",
+    "cNameNotFound" : "Não foi possível encontrar um registro CNAME/A apontando {subdomain} para {cnameRedirectURL}/{serverIPAddress}",
+    "invalidDomain" : "Domínio inválido!"
+  },
+  "aria" : {
+    "domainsList" : "Lista de domínios",
+    "deleteDomainConfirmation" : "Confirmação de exclusão de domínio",
+    "modalActions" : "Ações modais",
+    "customXmlSitemapMappings" : "Mapeamentos de mapa do site XML personalizado",
+    "editCustomPath" : "Editar caminho personalizado",
+    "selectPage" : "Selecione {pageName}"
+  },
+  "migrations" : {
+    "header" : "A migração é recomendada para este domínio",
+    "listBenefits" : "Aqui estão alguns benefícios:",
+    "benefit1" : "Funis e sites agora estão 15% mais rápidos do que antes.",
+    "benefit2" : "Melhor armazenamento em cache de páginas, prevenção simples de ataques DDoS.",
+    "benefit3" : "Mais recursos de segurança adicionados.",
+    "info" : "Migração necessária",
+    "button" : "Migrar domínio",
+    "setupInstruction" : "Instrução de configuração"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "common" : {
+    "save" : "Spara",
+    "cancel" : "Avbryt",
+    "lastUpdated" : "Senast uppdaterad",
+    "add" : "Lägg till",
+    "domain" : "Domän",
+    "edit" : "Redigera",
+    "delete" : "Radera",
+    "name" : "Namn",
+    "step" : "Steg {stepNumber}",
+    "proceed" : "Fortsätt",
+    "generate" : "Generera",
+    "generating" : "Genererar …",
+    "saving" : "Sparar …",
+    "adding" : "Lägger till …",
+    "back" : "Tillbaka",
+    "emptyText" : "Åh … det är tomt här inne!",
+    "noFunnelLookupsFound" : "Trattsökningar hittades inte!",
+    "okay" : "Okej",
+    "linking" : "Länkar …",
+    "linkDomain" : "Länkdomän",
+    "clearSearch" : "Rensa sökning",
+    "noDomainsFound" : "Inga domäner hittades",
+    "emptySearchText" : "Din sökning ”{searchTerm}” matchade ingen domän. Försök igen."
+  },
+  "header" : {
+    "domains" : "Domäner",
+    "addNewDomain" : "Lägg till ny domän",
+    "needHelp" : "Behöver du hjälp med att konfigurera domänen?"
+  },
+  "modals" : {
+    "addDomain" : "Lägg till domän",
+    "addYourOwnDomain" : "Lägg till din egen domän",
+    "robotsTxtCode" : "Robots.txt-kod",
+    "needHelpConfiguring" : "Behöver du hjälp med att konfigurera rotdomänen?",
+    "watchThisVideo" : "Titta på den här instruktionsvideon",
+    "addDomainNote" : "Obs: Se till att du har antingen en A-post som pekar på <code>{serverIPAddress}</code> eller en CNAME-post som pekar på <code>{cnameRedirectURL}</code> för <code>{subDomain}</code> i domänen ({rootDomain})",
+    "defaultPage" : "Standardsida",
+    "setDefault404" : "Ställ in standard 404-/felsida",
+    "selectDefaultPage" : "Välj en sida för rot-URL",
+    "xmlSiteMap" : "XML-webbplatskarta",
+    "selectFunnelForSiteMap" : "Välj de kanaler du vill lägga till i XML-webbplatskartan",
+    "customXmlSitemap" : "Anpassad XML-webbplatskarta",
+    "addNew" : "Lägg till ny",
+    "doYouWantToDelete" : "Vill du radera {item}?",
+    "urlsUpdated" : "Några av webbadresserna i tratten kan ha uppdaterats på grund av dubbletter av webbadresser.",
+    "xmlSuccessText" : "Du har nu skapat en XML-webbplats för denna domän som är avsedd att användas av sökmotorer. Du kan hitta mer information på",
+    "domainAddedSuccessFully" : "Grattis! Du kan nu ansluta {domainUrl} till en Produkt",
+    "linkDomainWithFunnel" : "Länka domän med tratt",
+    "selectDefaultFunnelStep" : "Ange standardsteg för tratt",
+    "additionalOptions" : "Ytterligare alternativ",
+    "redirectModalText" : "Den här domänen har länkats till omdirigerings-URL:er. Radera omdirigeringarna innan du raderar domänen.",
+    "takeMeToRedirects" : "Gå till sidan Omdirigeringar",
+    "customPath" : "Anpassad sökväg",
+    "lastModified" : "Senast ändrad",
+    "defaultPageInfo" : "Ange vilken sida dina besökare ska omdirigeras till när de öppnar domänens rotsökväg.",
+    "defaultErrorPageInfo" : "Ange vilken sida dina besökare ska omdirigeras till när de öppnar en ogiltig URL på din domän.",
+    "customPathDefaultValue" : "test_path?item=123"
+  },
+  "placeHolders" : {
+    "searchForDomain" : "Sök efter domäner",
+    "addDomainPlaceHolder" : "www.minwebbplats.com",
+    "addRobotsTxtCode" : "Lägg till robots.txt-kod för den här domänen",
+    "selectErrorPage" : "Välj en felsida för rot-URL",
+    "selectFunnelForDomain" : "Välj tratt för domänen",
+    "selectDefaultFunnelStepForDomain" : "Välj standardtrattsteg för domänen",
+    "selectErrorPageForDomain" : "Välj standard 404-/felsida för domänen",
+    "customPathExample" : "test_path?item1234"
+  },
+  "warning" : {
+    "requestInProgress" : "Begäran pågår …",
+    "regexRedirectExists" : "Den här domänen omdirigeras till {domain}"
+  },
+  "errors" : {
+    "urlInvalid" : "URL verkar vara ogiltig",
+    "somethingWentWrong" : "Något gick fel när domänen skulle raderas!",
+    "domainNameLimitError" : "Domännamnet får inte vara längre än 63 tecken!",
+    "domainAlreadyExists" : "Domän med samma namn finns redan!",
+    "domainAlreadyExistsInOtherLocation" : "En domän med samma namn finns redan på ett annat konto!",
+    "attachDomainFailed" : "Anslutning av domänen misslyckades!",
+    "cNameNotFound" : "Det gick inte att hitta en CNAME/A-post som pekar {subdomain} på {cnameRedirectURL}/{serverIPAddress}",
+    "invalidDomain" : "Ogiltig domän!"
+  },
+  "aria" : {
+    "domainsList" : "Domänlista",
+    "deleteDomainConfirmation" : "Bekräftelse på radering av domän",
+    "modalActions" : "Modala aktiviteter",
+    "customXmlSitemapMappings" : "Anpassad XML-webbplatskarta-mappningar",
+    "editCustomPath" : "Redigera anpassad sökväg",
+    "selectPage" : "Välj {pageName}"
+  },
+  "migrations" : {
+    "header" : "Migrering rekommenderas för den här domänen",
+    "listBenefits" : "Här är några fördelar:",
+    "benefit1" : "Trattar och webbplatser är nu 15 % snabbare än tidigare.",
+    "benefit2" : "Bättre cachning av sidor, enkelt förebyggande av DDoS-attacker.",
+    "benefit3" : "Fler extra säkerhetsfunktioner.",
+    "info" : "Migration krävs",
+    "button" : "Migrera domän",
+    "setupInstruction" : "Instruktioner för installation"
+  }
+}

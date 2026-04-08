@@ -1,0 +1,44 @@
+{
+  "name": "ghl-funnel-website",
+  "version": "0.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "lint-staged": {
+    "apps/**/*.{js,jsx,ts,tsx,vue}": [
+      "eslint --fix"
+    ]
+  },
+  "prettier": "./prettier.config.mjs",
+  "scripts": {
+    "build": "turbo run build",
+    "staging-build": "turbo run staging-build",
+    "dev": "turbo run dev --parallel",
+    "lint": "turbo run lint",
+    "format": "turbo run format",
+    "postinstall": "husky install",
+    "ar-login": "./ar-login.sh"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^17.3.0",
+    "@commitlint/config-conventional": "^17.3.0",
+    "@platform-ui/eslint-custom-rules": "^0.0.17",
+    "@platform-ui/prettier-config": "^1.0.1",
+    "husky": "^8.0.2",
+    "lint-staged": "^13.1.0",
+    "turbo": "latest"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.7"
+  },
+  "packageManager": "yarn@1.22.19",
+  "volta": {
+    "node": "20.11.1",
+    "yarn": "1.22.19"
+  }
+}

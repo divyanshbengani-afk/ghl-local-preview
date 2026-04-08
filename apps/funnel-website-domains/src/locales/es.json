@@ -1,0 +1,103 @@
+{
+  "common" : {
+    "save" : "Guardar",
+    "cancel" : "Cancelar",
+    "lastUpdated" : "Última actualización",
+    "add" : "Añadir",
+    "domain" : "Dominio",
+    "edit" : "Editar",
+    "delete" : "Borrar",
+    "name" : "Nombre",
+    "step" : "Paso {stepNumber}",
+    "proceed" : "Proceder",
+    "generate" : "Generar",
+    "generating" : "Generando...",
+    "saving" : "Guardando...",
+    "adding" : "Añadiendo...",
+    "back" : "Atrás",
+    "emptyText" : "Oooh... ¡Está vacío!",
+    "noFunnelLookupsFound" : "¡No se han encontrado las búsquedas de embudo!",
+    "okay" : "De acuerdo",
+    "linking" : "Enlazando...",
+    "linkDomain" : "Dominio de enlace",
+    "clearSearch" : "Borrar la búsqueda",
+    "noDomainsFound" : "No se han encontrado dominios",
+    "emptySearchText" : "Su búsqueda «{searchTerm}» no coincide con ningún dominio. Inténtelo de nuevo."
+  },
+  "header" : {
+    "domains" : "Dominios",
+    "addNewDomain" : "Añadir nuevo dominio",
+    "needHelp" : "¿Necesita ayuda para configurar el dominio?"
+  },
+  "modals" : {
+    "addDomain" : "Añadir dominio",
+    "addYourOwnDomain" : "Añada su propio dominio",
+    "robotsTxtCode" : "Código robots.txt",
+    "needHelpConfiguring" : "¿Necesita ayuda para configurar el dominio raíz?",
+    "watchThisVideo" : "Vea este videotutorial",
+    "addDomainNote" : "Nota: Asegúrese de tener un registro A que señale a <code>{serverIPAddress}</code> o un registro CNAME que señale a <code>{cnameRedirectURL}</code> para <code>{subDomain}</code> en el dominio ({rootDomain})",
+    "defaultPage" : "Página por defecto",
+    "setDefault404" : "Establecer la página de error 404 por defecto",
+    "selectDefaultPage" : "Seleccione una página para la URL raíz",
+    "xmlSiteMap" : "Mapa del sitio XML",
+    "selectFunnelForSiteMap" : "Seleccionar los embudos que desea añadir al mapa del sitio XML",
+    "customXmlSitemap" : "Mapa del sitio XML personalizado",
+    "addNew" : "Añadir nuevo",
+    "doYouWantToDelete" : "¿Desea eliminar {item}?",
+    "urlsUpdated" : "Es posible que algunas de las URL del embudo se hayan actualizado debido a URL duplicadas.",
+    "xmlSuccessText" : "Ya ha creado un sitio XML para este dominio, destinado a su uso por los motores de búsqueda. Puede encontrar más información en",
+    "domainAddedSuccessFully" : "¡ Felicidades! ahora Tú conectar {domainUrl} con un Producto",
+    "linkDomainWithFunnel" : "Enlazar el dominio con el embudo",
+    "selectDefaultFunnelStep" : "Establecer el paso del embudo por defecto",
+    "additionalOptions" : "Opciones adicionales",
+    "redirectModalText" : "Este dominio tiene URL de redireccionamiento enlazadas a él. Elimine los redireccionamientos antes de eliminar el dominio.",
+    "takeMeToRedirects" : "Llévame a la página de redireccionamientos",
+    "customPath" : "Ruta personalizada",
+    "lastModified" : "Última modificación",
+    "defaultPageInfo" : "Especifique la página a la que se redirigirá a sus visitantes cuando accedan a la ruta raíz del dominio.",
+    "defaultErrorPageInfo" : "Especifique la página a la que se redirigirá a sus visitantes cuando accedan a una URL no válida en su dominio.",
+    "customPathDefaultValue" : "test_path?item=123"
+  },
+  "placeHolders" : {
+    "searchForDomain" : "Buscar dominios",
+    "addDomainPlaceHolder" : "www.mywebsite.com",
+    "addRobotsTxtCode" : "Añadir código robots.txt para este dominio",
+    "selectErrorPage" : "Seleccione una página de error para la URL raíz",
+    "selectFunnelForDomain" : "Seleccionar embudo para el dominio",
+    "selectDefaultFunnelStepForDomain" : "Seleccionar el paso del embudo por defecto para el dominio",
+    "selectErrorPageForDomain" : "Seleccionar página de error 404 por defecto para el dominio",
+    "customPathExample" : "test_path?item1234"
+  },
+  "warning" : {
+    "requestInProgress" : "Solicitud en progreso...",
+    "regexRedirectExists" : "Este dominio se redirige a {domain}"
+  },
+  "errors" : {
+    "urlInvalid" : "No parece una URL válida",
+    "somethingWentWrong" : "¡Algo a ido mal al eliminar el dominio!",
+    "domainNameLimitError" : "El nombre de dominio no puede superar los 63 caracteres.",
+    "domainAlreadyExists" : "¡El dominio con el mismo nombre ya existe!",
+    "domainAlreadyExistsInOtherLocation" : "Un dominio con el mismo nombre ya existe con otra cuenta.",
+    "attachDomainFailed" : "Error al adjuntar dominio.",
+    "cNameNotFound" : "No se ha podido encontrar un registro CNAME/A que apunte {subdomain} a {cnameRedirectURL}/{serverIPAddress}",
+    "invalidDomain" : "¡Dominio no válido!"
+  },
+  "aria" : {
+    "domainsList" : "Lista de dominios",
+    "deleteDomainConfirmation" : "Confirmación de eliminación del dominio",
+    "modalActions" : "Modal Actividades",
+    "customXmlSitemapMappings" : "Asignaciones de mapas del sitio XML personalizadas",
+    "editCustomPath" : "Editar ruta personalizada",
+    "selectPage" : "Seleccionar {pageName}"
+  },
+  "migrations" : {
+    "header" : "Se recomienda la migración para este dominio",
+    "listBenefits" : "Aquí tiene algunas ventajas:",
+    "benefit1" : "Los embudos y sitios web ahora son un 15 % más rápidos que antes.",
+    "benefit2" : "Mejor almacenamiento en caché de las páginas, fácil prevención de ataques DDoS.",
+    "benefit3" : "Más características de seguridad añadidas.",
+    "info" : "Se necesita migración",
+    "button" : "Migrar dominio",
+    "setupInstruction" : "Instrucciones de instalación"
+  }
+}

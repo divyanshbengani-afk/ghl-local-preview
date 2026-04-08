@@ -1,0 +1,139 @@
+---
+description: These rules are helpful for accessible and uniform UI dev across all apps globs
+globs: 
+alwaysApply: false
+---
+---
+description: These rules are helpful for accessible and uniform UI dev across all apps
+globs: 
+alwaysApply: false
+---
+
+# Code Quality Guidelines
+- Avoid prop drilling to prevent:
+  - Unnecessary re-renders of intermediate components
+  - Performance degradation from passing props through multiple levels
+  - Complex prop management and maintenance
+- Minimize component re-renders by optimizing state management
+- Create Higher Order Components (HOCs) for reusable logic
+- Use concise and descriptive variable names
+- Follow consistent ID naming convention: `{product}-{element}-{action}` (e.g., `ad_manager-button-create_ad`)
+- Assign unique, descriptive keys in loops: `{context}-{item}-{index}` (e.g., `ad-campaign-item-0`)
+- Strictly adhere to ESLint rules
+- Clean up event listeners and timeouts in component lifecycle hooks
+- Implement `onUnmounted` lifecycle hook to clear component state
+- Extract common styles into Tailwind utility functions
+- Use multiword component names for clarity
+- Break down complex functions into smaller, focused units
+
+# Component Structure
+- Use Vue 3 with TypeScript and `<script setup lang="ts">` syntax
+- Follow consistent component organization:
+  ```vue
+  <script setup lang="ts">
+  // 1. External Imports
+  import { UIButton, UICard } from '@gohighlevel/ghl-ui'
+  import { IconSearch } from '@gohighlevel/ghl-icons/24/outline'
+
+  // 2. Type Definitions
+  interface Props {
+    // Define prop types here
+  }
+
+  // 3. Props Declaration
+  const props = defineProps<Props>()
+
+  // 4. Emits Declaration
+  const emit = defineEmits(['emit-example'])
+
+  // 5. State Management
+  const loading = ref<boolean>(false)
+
+  // 6. Computed Properties
+  const isSingleType = computed(() => true)
+
+  // 7. Methods (using arrow functions)
+  const example = () => true
+
+  // 8. Lifecycle Hooks
+  onMounted(() => {
+    // Initialization logic
+  })
+
+  onUnmounted(() => {
+    // Cleanup logic
+  })
+  </script>
+
+  <style scoped>
+  </style>
+  ```
+
+# Tailwind Usage Guidelines
+- Prioritize Tailwind utility classes over custom CSS
+- Reference Tailwind documentation for available utilities
+- Use `@apply` directive only for frequently reused class combinations
+
+# Accessibility Standards
+- Ensure accessibility for buttons, links, inputs, selects, and images.
+- Implement proper accessibility attributes:
+  - Use `aria-label`, `aria-describedby`, and `aria-labelledby`
+  - Define ARIA roles for non-semantic elements
+  - Include descriptive `alt` text for images
+- Best practices:
+  - Prefer semantic HTML elements
+  - Ensure keyboard navigation support
+  - Maintain visible focus indicators
+
+# Translation Implementation
+- Use translation keys for all text content
+- Format: `$t('namespace.key')` or `t('namespace.key')`
+- Avoid hardcoded text strings
+
+# TypeScript Guidelines
+- Define interfaces for all function parameters and return types
+- Specify explicit types for variables and parameters
+- Best practices:
+  - Create dedicated interface files for shared types
+  - Utilize generics for flexible type definitions
+  - Export commonly used interfaces
+
+# Documentation Requirements
+```typescript
+/**
+ * @description Function purpose and behavior
+ * @author Developer name
+ * @param {InterfaceType} paramName - Parameter description (use interfaces whenever possible)
+ * @returns {ReturnType} Description of return value
+ */
+```
+
+# UI Component Implementation
+- Always use official GHL UI libraries:
+  - `@gohighlevel/ghl-ui` - Core UI components
+  - `@gohighlevel/ghl-icons` - Icon components (24/outline, 24/solid, etc.)
+
+Example implementation:
+```vue
+<script setup lang="ts">
+// Import UI components from ghl-ui
+import { UIButton, UICard, UIInput } from '@gohighlevel/ghl-ui'
+
+// Import icons (specify size and style)
+import { Send03Icon, SearchIcon } from '@gohighlevel/ghl-icons/24/outline'
+import { StarIcon } from '@gohighlevel/ghl-icons/24/solid'
+</script>
+
+<template>
+  <UICard>
+    <UIButton
+      type="default"
+      id="ad_manager-btn-exclude_people"
+      @click="() => handleListAdd('exclude')"
+    >
+      <Send03Icon class="mr-2" />
+      {{ $t('excludePeople') }}
+    </UIButton>
+  </UICard>
+</template>
+```

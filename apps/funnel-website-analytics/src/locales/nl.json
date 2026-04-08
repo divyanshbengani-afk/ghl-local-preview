@@ -1,0 +1,211 @@
+{
+  "aboutStats": "Statistieken beter begrijpen",
+  "analyticsDescription": "Volg en analyseer moeiteloos de belangrijkste statistieken met onze site-analysetool.",
+  "page_view": "Views Page",
+  "optin": "Optin",
+  "sale": "Verkoop",
+  "optin_conversion_rate": "Conversiepercentage opt-in",
+  "webinar": "Registraties",
+  "recurring_webinar": "Terugkerend",
+  "listOf": "List of",
+  "funnel": "Trechters",
+  "step": "Stappen",
+  "browsers": "Browsers",
+  "topBrowsers": "Top Browser",
+  "users": "Gebruikers",
+  "topClientIps": "Belangrijkste klant-IP's",
+  "clientIps": "IP-adressen van klanten",
+  "requests": "Verzoeken",
+  "statsDataWarning": "Gegevens vastgelegd van {0}. Alle gegevens van vóór deze datum zullen als onbekend worden weergegeven",
+  "statsDataWarningTitle": "Wij zijn op {0} begonnen met het verzamelen van deze gegevens",
+  "statsDataWarningSubtext": "Gegevens voor eerdere datums zijn niet opgenomen",
+  "statsDataWarningDate": "28 augustus 2024",
+  "statsDataWarningDateGeo": "24th, Sep, 2025",
+  "statsDataWarningDateExternal": "20 januari 2026",
+  "unknown": "Onbekend",
+  "topVisitsBy": "Bovenste bezoeken via",
+  "pageViewsBy": "Paginaweergaves door",
+  "country": "Land",
+  "city": "Stad",
+  "state": "Provincie",
+  "countries": "Landen",
+  "cities": "Steden",
+  "regions": "Staten / Provincies",
+  "totalNumberOfVisitors": "Total number of :",
+  "trafficByDeviceType": "Verkeer via apparaatType",
+  "devices": "Apparaten",
+  "noOfPublishedBlogSites": "Aantal Gepubliceerde Blog van Sites",
+  "noOfPublishedPosts": "Aantal Gepubliceerde Berichten",
+  "noOfClicksOnLinks": "Aantal klikken op links",
+  "topPerformingBlogPosts": "Best presterende blogposts",
+  "deviceBreakdown": "Uitsplitsing per apparaat",
+  "postVisitsByCategory": "Delen bezoeken via categorieën",
+  "authorLinksClicked": "Auteurslinks aangeklikt",
+  "noOfBlogsImported": "Aantal van geïmporteerde blogs",
+  "acquisitionData": "Acquisitiegegevens",
+  "activeUsers": "Actieve gebruikers",
+  "trafficChannel": "Verkeerskanaal",
+  "trafficSource": "Bron/Gemiddeld",
+  "videoAnalytics": "Overzicht van video-engagement",
+  "videoEngagement": "Video-engagement",
+  "onlyOnDemand": "Alleen beschikbaar voor Aan-demand",
+  "sessionAnalytics": "Serieoverzicht",
+  "totalRegistrations": "Totaal aantal registraties",
+  "totalAttendees": "Totaal aantal deelnemers",
+  "repeatAttendees": "Terugkerende deelnemers",
+  "avgAttendance": "Gem. aantal bezoekers",
+  "avgConversion": "Gem. conversie %",
+  "sessions": "Sessies",
+  "sessionBreakdown": "Uitsplitsing van de sessie",
+  "sessionDate": "Sessiedatum",
+  "registrations": "Registraties",
+  "attendees": "Deelnemers",
+  "converionPercent": "Conversie %",
+  "deletedSession": "Verwijderde sessie",
+  "noFixedTime": "Geen vaste tijd",
+  "averageTime": "Gemiddelde tijd",
+  "quickDropoffRate": "Verlaten binnen 30 seconden",
+  "minutes": "Minuten",
+  "minsSpent": "minuten besteed",
+  "totalSessions": "Totaal aantal sessies",
+  "averageTimeSpent": "Gemiddelde bestede tijd",
+  "dropOffSpike": "Drop-off piek",
+  "videoPlay": "Video afspelen",
+  "videoPauses": "Video gepauzeerd",
+  "completion": "Voltooiing",
+  "numOfUsers": "Aantal gebruikers",
+  "videoProgress": "Voortgang video (%)",
+  "total_views": "Totaal aantal weergaven",
+  "responses": "Antwoorden",
+  "average_time": "Gemiddelde tijd",
+  "completion_rate": "Voltooiingspercentage",
+  "qr_scan": "QR scans",
+  "total_page_views": "Totaal aantal paginaweergaves",
+  "unique_users": "Unieke gebruikers",
+  "total_form_views": "Totaal aantal formulierweergaven",
+  "app": {
+    "testBuild": "Test Build"
+  },
+  "aggregate": {
+    "tooltipComparison": "{title} voor de geselecteerde periode ten opzichte van de vorige periode.",
+    "infinite": "Oneindig"
+  },
+  "analytics": {
+    "uniqueLabel": "Uniek {label}"
+  },
+  "charts": {
+    "visitorTooltip": "{name}: {value} bezoekers",
+    "seriesValue": "{name} naar {value}",
+    "flagAlt": "{country} Markeringen",
+    "visitors": "Bezoekers"
+  },
+  "common": {
+    "analytics": "Analyses",
+    "all": "Alle"
+  },
+  "filters": {
+    "placeholder": {
+      "selectEntity": "Selecteren trechter/Site"
+    },
+    "types": {
+      "funnels": "Trechters",
+      "websites": "Websites",
+      "qrCodes": "QR-codes",
+      "webinars": "Webinars",
+      "blogs": "Blogs",
+      "forms": "Formulieren",
+      "surveys": "Enquêtes",
+      "externalAnalytics": "Externe tracking"
+    },
+    "shortcuts": {
+      "last7Days": "Laatste 7 dagen",
+      "last14Days": "Afgelopen 14 dagen",
+      "last30Days": "Afgelopen 30 dagen",
+      "last60Days": "Laatste 60 dagen",
+      "last90Days": "Laatste 90 dagen"
+    },
+    "apply": "Toepassen",
+    "cancel": "Annuleren",
+    "advancedFilter": "Geavanceerd filter",
+    "clearFilters": "Filters wissen",
+    "addFilter": "Filter toevoegen",
+    "maxFiltersReached": "Maximaal {0} filters toegestaan. Verwijder er één om meer toe te voegen",
+    "addNestedFilter": "Geneste filter toevoegen",
+    "and": "EN",
+    "or": "OF",
+    "removeFilter": "Filter verwijderen",
+    "operators": {
+      "is": "Is",
+      "isNot": "Is niet"
+    },
+    "fields": {
+      "city": "Stad",
+      "region": "Staat/Provincie",
+      "country": "Land",
+      "pageId": "Paginatitel",
+      "browser": "Browser",
+      "deviceType": "Apparaattype",
+      "trafficSource": "Bron/Gemiddeld",
+      "trafficChannel": "Verkeersbron"
+    },
+    "placeholders": {
+      "selectField": "Veld selecteren",
+      "selectOperator": "Gebruiker selecteren",
+      "selectValue": "Selecteer waarde(n)",
+      "selectPreset": "Selecteer voorinstelling"
+    },
+    "validation": {
+      "fieldRequired": "Veld is verplicht",
+      "operatorRequired": "Operator is vereist",
+      "valueRequired": "Er is minimaal één waarde vereist"
+    }
+  },
+  "helper": {
+    "safariIos": "Safari iOS"
+  },
+  "media": {
+    "blogImageAlt": "Afbeelding bij blogpost"
+  },
+  "stats": {
+    "form": {
+      "formName": "Naam formulier",
+      "lastUpdated": "Geüpdatet op"
+    },
+    "qr": {
+      "name": "Naam",
+      "type": "Type",
+      "totalScans": "Totaal aantal scans"
+    },
+    "survey": {
+      "surveyName": "Naam enquête",
+      "slideView": "Slideweergave",
+      "views": "Weergaven",
+      "dropOff": "Inleveren"
+    },
+    "externalAnalytics": {
+      "formName": "Naam formulier",
+      "pageName": "Paginanaam",
+      "lastUpdated": "Geüpdatet op",
+      "totalResponses": "Totaal aantal reacties"
+    }
+  },
+  "allForms": "Alle formulieren",
+  "table": {
+    "qrScan": "Scannen met QR",
+    "slideViews": "Slideweergaven"
+  },
+  "externalAnalytics": {
+    "filter": "Filter",
+    "filterBy": "Filteren op",
+    "clear": "Wissen",
+    "forms": "Formulieren",
+    "pages": "Pagina's",
+    "domains": "Domeinen",
+    "allForms": "Alle formulieren",
+    "allPages": "Alle pagina's",
+    "allDomains": "Alle domeinen",
+    "selectForm": "Formulier selecteren",
+    "selectPage": "Pagina selecteren",
+    "selectDomain": "Selecteer domein"
+  }
+}

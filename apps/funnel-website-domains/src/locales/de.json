@@ -1,0 +1,103 @@
+{
+  "common" : {
+    "save" : "Speichern",
+    "cancel" : "Stornieren",
+    "lastUpdated" : "Zuletzt aktualisiert",
+    "add" : "Hinzufügen",
+    "domain" : "Domain",
+    "edit" : "Bearbeiten",
+    "delete" : "Löschen",
+    "name" : "Name",
+    "step" : "Schritt {stepNumber}",
+    "proceed" : "Fortfahren",
+    "generate" : "Erzeugen",
+    "generating" : "Generieren...",
+    "saving" : "Speichern...",
+    "adding" : "Addierend...",
+    "back" : "Zurück",
+    "emptyText" : "Oh...hier ist es leer!",
+    "noFunnelLookupsFound" : "Funnel-Lookups nicht gefunden!",
+    "okay" : "Okay",
+    "linking" : "Verlinkung...",
+    "linkDomain" : "Link-Domain",
+    "clearSearch" : "Suche zurücksetzen",
+    "noDomainsFound" : "Keine Domains gefunden",
+    "emptySearchText" : "Ihre Suche „{searchTerm}“ hat mit keiner Domain übereingestimmt. Bitte versuchen Sie es erneut."
+  },
+  "header" : {
+    "domains" : "Domains",
+    "addNewDomain" : "Neue Domain hinzufügen",
+    "needHelp" : "Benötigen Sie Hilfe bei der Konfiguration der Domain?"
+  },
+  "modals" : {
+    "addDomain" : "Domain hinzufügen",
+    "addYourOwnDomain" : "Fügen Sie Ihre eigene Domain hinzu",
+    "robotsTxtCode" : "Robots.txt-Code",
+    "needHelpConfiguring" : "Benötigen Sie Hilfe bei der Konfiguration der Root-Domain?",
+    "watchThisVideo" : "Sehen Sie sich dieses Anleitungsvideo an",
+    "addDomainNote" : "Hinweis: Bitte stellen Sie sicher, dass Sie entweder einen A-Record haben, der auf zeigt, oder <code>{serverIPAddress}</code> <code>{cnameRedirectURL}</code> einen CNAME-Record, der <code>{subDomain}</code> auf {rootDomain}zeigt, für in der Domain ().",
+    "defaultPage" : "Standardseite",
+    "setDefault404" : "Standard 404/Fehlerseite festlegen",
+    "selectDefaultPage" : "Wählen Sie eine Seite für die Stamm-URL aus",
+    "xmlSiteMap" : "XML Sitemap",
+    "selectFunnelForSiteMap" : "Wählen Sie die Funnels aus, die Sie zur XML-Sitemap hinzufügen möchten",
+    "customXmlSitemap" : "Benutzerdefinierte XML-Sitemap",
+    "addNew" : "Neu hinzufügen",
+    "doYouWantToDelete" : "Möchten Sie {item} löschen?",
+    "urlsUpdated" : "Einige der URLs im Funnel wurden möglicherweise aufgrund doppelter URLs aktualisiert.",
+    "xmlSuccessText" : "Sie haben jetzt eine XML-Site für diese Domain erstellt, die für die Verwendung durch Suchmaschinen bestimmt ist. Weitere Informationen finden Sie unter",
+    "domainAddedSuccessFully" : "Glückwunsch! Sie können jetzt {domainUrl} mit einem Produkt verbinden",
+    "linkDomainWithFunnel" : "Domain mit Funnel verbinden",
+    "selectDefaultFunnelStep" : "Standard-Funnel-Stufe festlegen",
+    "additionalOptions" : "Zusätzliche Optionen",
+    "redirectModalText" : "Mit diesem Domain sind Weiterleitungs-URLs verknüpft. Bitte löschen Sie die Weiterleitungen, bevor Sie die Domain löschen.",
+    "takeMeToRedirects" : "Bringen Sie mich zur Seite „Weiterleitungen“",
+    "customPath" : "Benutzerdefinierter Pfad",
+    "lastModified" : "Zuletzt geändert",
+    "defaultPageInfo" : "Geben Sie die Seite an, auf die Ihre Besucher weitergeleitet werden, wenn sie auf den Stammpfad der Domain zugreifen.",
+    "defaultErrorPageInfo" : "Geben Sie die Seite an, auf die Ihre Besucher weitergeleitet werden, wenn sie auf eine ungültige URL in Ihrer Domain zugreifen.",
+    "customPathDefaultValue" : "test_path?item=123"
+  },
+  "placeHolders" : {
+    "searchForDomain" : "Suche nach Domains",
+    "addDomainPlaceHolder" : "www.meinewebsite.com",
+    "addRobotsTxtCode" : "Fügen Sie den robots.txt-Code für diese Domain hinzu",
+    "selectErrorPage" : "Wählen Sie eine Fehlerseite für die Stamm-URL aus",
+    "selectFunnelForDomain" : "Funnel für Domain auswählen",
+    "selectDefaultFunnelStepForDomain" : "Standard-Funnel-Stufe für Domain auswählen",
+    "selectErrorPageForDomain" : "Wählen Sie die Standard-404-/Fehlerseite für die Domain",
+    "customPathExample" : "test_path?item1234"
+  },
+  "warning" : {
+    "requestInProgress" : "Anfrage in Bearbeitung...",
+    "regexRedirectExists" : "Diese Domain wird umgeleitet zu {domain}"
+  },
+  "errors" : {
+    "urlInvalid" : "Die URL scheint abgelaufen zu sein",
+    "somethingWentWrong" : "Beim Löschen der Domain ist ein Fehler aufgetreten!",
+    "domainNameLimitError" : "Der Domainname darf 63 Zeichen nicht überschreiten!",
+    "domainAlreadyExists" : "Eine Domain mit demselben Namen existiert bereits!",
+    "domainAlreadyExistsInOtherLocation" : "Domain mit dem gleichen Namen existiert bereits mit einem anderen Konto!",
+    "attachDomainFailed" : "Das Anhängen der Domain ist fehlgeschlagen!",
+    "cNameNotFound" : "Es konnte kein CNAME/A-Eintrag gefunden werden, der von {subdomain} auf {cnameRedirectURL}/{serverIPAddress}verweist.",
+    "invalidDomain" : "Ungültige Domain!"
+  },
+  "aria" : {
+    "domainsList" : "Domainliste",
+    "deleteDomainConfirmation" : "Bestätigung zum Löschen der Domain",
+    "modalActions" : "Modale Aktivitäten",
+    "customXmlSitemapMappings" : "Benutzerdefinierte XML Sitemap-Zuordnungen",
+    "editCustomPath" : "Benutzerdefinierten Pfad bearbeiten",
+    "selectPage" : "{pageName}auswählen"
+  },
+  "migrations" : {
+    "header" : "Für diese Domain wird eine Migration empfohlen",
+    "listBenefits" : "Hier sind einige Vorteile:",
+    "benefit1" : "Funnels & Websites sind jetzt 15 % schneller als zuvor.",
+    "benefit2" : "Besseres Caching von Seiten, einfache Verhinderung von DDoS-Angriffen.",
+    "benefit3" : "Weitere zusätzliche Sicherheitseigenschaften.",
+    "info" : "Migration erforderlich",
+    "button" : "Domain migrieren",
+    "setupInstruction" : "Anleitung zur Einrichtung"
+  }
+}

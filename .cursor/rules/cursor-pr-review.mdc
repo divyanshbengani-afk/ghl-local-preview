@@ -1,0 +1,54 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+
+# Code Review Rules
+
+## 1. Code Quality & Best Practices
+- Find unnecessary console.log statements
+- Identify unused variables, imports, and functions
+- Suggest more concise or idiomatic syntax
+- Flag magic numbers that should be constants
+- Verify consistent naming conventions
+
+## 2. Error Handling
+- Check for proper try-catch blocks around I/O operations, API calls, and other error-prone code
+- Ensure errors are properly logged/handled rather than swallowed
+- Verify proper rejection handling in promises and async functions
+
+## 3. Performance Considerations
+- Identify potential memory leaks (e.g., event listeners not cleaned up)
+- Flag inefficient operations inside loops
+- Check for unnecessary re-renders in UI components
+- Look for expensive computations that could be memoized
+
+## 4. Security Concerns
+- Find potential XSS vulnerabilities (unescaped user input)
+- Check for proper input validation
+- Look for hardcoded secrets or credentials
+- Verify proper authentication/authorization checks
+
+## 5. Code Structure
+- Identify code that can be moved to utility files
+- Find duplicated logic that could be abstracted
+- Check for overly complex functions that should be broken down
+- Identify unreachable or dead code
+
+## 6. Testing & Documentation
+- Check for missing JSDoc comments on public APIs
+- Ensure edge cases are properly handled and tested
+
+## 7. Accessibility & Internationalization
+- Verify proper accessibility attributes on UI elements
+- Check for hardcoded strings that should be internationalized
+- Ensure all user-facing text uses i18n translation keys
+- Look for:
+  - Direct string literals in templates (should use $t or t function)
+  - Hardcoded error messages (should use i18n keys)
+  - Placeholder texts (should be translated)
+  - Button labels and aria-labels (should use i18n)
+  - Title and description attributes (should be translated)
+  - Dynamic string concatenation (should use i18n interpolation)
+  - Alert and notification messages (should use i18n)

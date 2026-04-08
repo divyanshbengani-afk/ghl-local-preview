@@ -1,0 +1,211 @@
+{
+  "aboutStats": "Ymmärrä enemmän tilastoista",
+  "analyticsDescription": "Seuraa ja analysoi keskeisiä mittareita vaivattomasti sivustojen analytiikkatyökalullamme",
+  "page_view": "Sivu Näkymät",
+  "optin": "Otain",
+  "sale": "Myynti",
+  "optin_conversion_rate": "Ota Konversioastein",
+  "webinar": "Rekisteröinnit",
+  "recurring_webinar": "Toistuva",
+  "listOf": "Luettelo –",
+  "funnel": "Suppilot",
+  "step": "Vaiheet",
+  "browsers": "Selaimet",
+  "topBrowsers": "Ylä-; Ylin selaimet",
+  "users": "Käyttäjät",
+  "topClientIps": "Asiakkaiden tärkeimmät IP-osoitteet",
+  "clientIps": "Asiakkaiden IP-osoitteet",
+  "requests": "Pyynnöt",
+  "statsDataWarning": "Tiedot on kerätty osoitteesta {0}. Kaikki tätä päivämäärää edeltävät tiedot näytetään tuntemattomina",
+  "statsDataWarningTitle": "Aloitimme näiden tietojen keräämisen {0}",
+  "statsDataWarningSubtext": "Tätä aikaisempien päivämäärien tiedot eivät ole mukana",
+  "statsDataWarningDate": "28. elokuuta 2024",
+  "statsDataWarningDateGeo": "24th, Sep, 2025",
+  "statsDataWarningDateExternal": "20. tammikuuta 2026",
+  "unknown": "Tuntematon",
+  "topVisitsBy": "Suosituimmat vierailut:",
+  "pageViewsBy": "Sivun näyttökerrat",
+  "country": "Maa",
+  "city": "Kaupunki",
+  "state": "Osavaltio",
+  "countries": "Maat",
+  "cities": "Kaupungit",
+  "regions": "Osavaltiot/provinssit",
+  "totalNumberOfVisitors": "Luku yhteensä - vierailijat:",
+  "trafficByDeviceType": "Liikenne laitetyypeittäin",
+  "devices": "Laitteet",
+  "noOfPublishedBlogSites": "Julkaistujen blogisivustojen lukumäärä",
+  "noOfPublishedPosts": "Tehtyjen julkaisujen lukumäärä",
+  "noOfClicksOnLinks": "Linkkien klikkausten lukumäärä",
+  "topPerformingBlogPosts": "Parhaat blogijulkaisut",
+  "deviceBreakdown": "Laitteen vikaantuminen",
+  "postVisitsByCategory": "Julkaisun vierailut kategorioittain",
+  "authorLinksClicked": "Tekijän linkkejä klikattu",
+  "noOfBlogsImported": "Tuotujen blogien lukumäärä",
+  "acquisitionData": "Asiakashankintatiedot",
+  "activeUsers": "Aktiiviset käyttäjät",
+  "trafficChannel": "Liikennekanava",
+  "trafficSource": "Lähde/Media",
+  "videoAnalytics": "Videoiden sitoutumisen yleiskatsaus",
+  "videoEngagement": "Videoiden sitouttaminen",
+  "onlyOnDemand": "Saatavilla vain tilauksesta",
+  "sessionAnalytics": "Sarjan yleiskatsaus",
+  "totalRegistrations": "Rekisteröinnit yhteensä",
+  "totalAttendees": "Osallistujien kokonaismäärä",
+  "repeatAttendees": "Toistuvat osallistujat",
+  "avgAttendance": "Keskimääräinen osallistuminen",
+  "avgConversion": "Keskimääräinen konversioprosentti %",
+  "sessions": "Istunnot",
+  "sessionBreakdown": "Istunnon erittely",
+  "sessionDate": "Istunnon päivämäärä",
+  "registrations": "Rekisteröinnit",
+  "attendees": "Osallistujat",
+  "converionPercent": "Konversioprosentti",
+  "deletedSession": "Poistettu istunto",
+  "noFixedTime": "Ei määriteltyä aikaa",
+  "averageTime": "Keskimääräinen aika",
+  "quickDropoffRate": "Poistu ennen 30 sekuntia",
+  "minutes": "Minuuttia",
+  "minsSpent": "minuuttia käytetty",
+  "totalSessions": "Istuntoja yhteensä",
+  "averageTimeSpent": "Keskimääräinen käytetty aika",
+  "dropOffSpike": "Palautuksen lyhytaikainen huippuarvo",
+  "videoPlay": "Videon toisto",
+  "videoPauses": "Video keskeytyy",
+  "completion": "Valmistuminen",
+  "numOfUsers": "Käyttäjien lukumäärä",
+  "videoProgress": "Videon edistyminen (%)",
+  "total_views": "Näyttökertoja yhteensä",
+  "responses": "Vastaukset",
+  "average_time": "Keskimääräinen aika",
+  "completion_rate": "Valmistumisprosentti",
+  "qr_scan": "QR-skannaukset",
+  "total_page_views": "Sivun näyttökerrat yhteensä",
+  "unique_users": "Yksilölliset käyttäjät",
+  "total_form_views": "Lomakkeen näyttökerrat yhteensä",
+  "app": {
+    "testBuild": "Testiversio"
+  },
+  "aggregate": {
+    "tooltipComparison": "{title} valitulla ajanjaksolla verrattuna edelliseen ajanjaksoon.",
+    "infinite": "Ääretön"
+  },
+  "analytics": {
+    "uniqueLabel": "Yksilöllinen {label}"
+  },
+  "charts": {
+    "visitorTooltip": "{name}: {value} vierailijaa",
+    "seriesValue": "{name}: {value}",
+    "flagAlt": "Maan {country} lippu",
+    "visitors": "Vierailijat"
+  },
+  "common": {
+    "analytics": "Analytiikka",
+    "all": "Kaikki"
+  },
+  "filters": {
+    "placeholder": {
+      "selectEntity": "Valitse suppilo/verkkosivusto"
+    },
+    "types": {
+      "funnels": "Suppilot",
+      "websites": "Verkkosivustot",
+      "qrCodes": "QR-koodit",
+      "webinars": "Webinaarit",
+      "blogs": "Blogit",
+      "forms": "Lomakkeet",
+      "surveys": "Kyselyt",
+      "externalAnalytics": "Ulkoinen seuranta"
+    },
+    "shortcuts": {
+      "last7Days": "Viimeiset 7 päivää",
+      "last14Days": "Viimeiset 14 päivää",
+      "last30Days": "Viimeiset 30 päivää",
+      "last60Days": "Viimeiset 60 päivää",
+      "last90Days": "Viimeiset 90 päivää"
+    },
+    "apply": "Käytä",
+    "cancel": "Peruuta",
+    "advancedFilter": "Lisäsuodatin",
+    "clearFilters": "Tyhjennä suodattimet",
+    "addFilter": "Lisää suodatin",
+    "maxFiltersReached": "Sallittu enimmäismäärä {0} suodattimia. Lisää enemmän poistamalla yksi.",
+    "addNestedFilter": "Lisää sisäkkäinen suodatin",
+    "and": "JA",
+    "or": "TAI",
+    "removeFilter": "Poista suodatin",
+    "operators": {
+      "is": "On",
+      "isNot": "Ei ole"
+    },
+    "fields": {
+      "city": "Kaupunki",
+      "region": "Osavaltio/maakunta",
+      "country": "Maa",
+      "pageId": "Sivun otsikko",
+      "browser": "Selain",
+      "deviceType": "Laitteen tyyppi",
+      "trafficSource": "Lähde/keskikokoinen",
+      "trafficChannel": "Liikenteen lähde"
+    },
+    "placeholders": {
+      "selectField": "Valitse kenttä",
+      "selectOperator": "Valitse käyttäjä",
+      "selectValue": "Valitse arvo(t)",
+      "selectPreset": "Valitse esiasetus"
+    },
+    "validation": {
+      "fieldRequired": "Kenttä on pakollinen",
+      "operatorRequired": "Käyttäjä on pakollinen",
+      "valueRequired": "Vähintään yksi arvo on pakollinen"
+    }
+  },
+  "helper": {
+    "safariIos": "Safari iOS"
+  },
+  "media": {
+    "blogImageAlt": "Blogijulkaisun kuva"
+  },
+  "stats": {
+    "form": {
+      "formName": "Lomakkeen nimi",
+      "lastUpdated": "Päivitetty viimeksi"
+    },
+    "qr": {
+      "name": "Nimi",
+      "type": "Tyyppi",
+      "totalScans": "Skannaukset yhteensä"
+    },
+    "survey": {
+      "surveyName": "Kyselyn nimi",
+      "slideView": "Dianäkymä",
+      "views": "Näyttökerrat",
+      "dropOff": "Palautus"
+    },
+    "externalAnalytics": {
+      "formName": "Lomakkeen nimi",
+      "pageName": "Sivun nimi",
+      "lastUpdated": "Päivitetty viimeksi",
+      "totalResponses": "Vastauksia yhteensä"
+    }
+  },
+  "allForms": "Kaikki lomakkeet",
+  "table": {
+    "qrScan": "Skannaa QR-koodilla",
+    "slideViews": "Dianäkymät"
+  },
+  "externalAnalytics": {
+    "filter": "Suodata",
+    "filterBy": "Suodatusperuste",
+    "clear": "Tyhjennä",
+    "forms": "Lomakkeet",
+    "pages": "Sivut",
+    "domains": "Verkkotunnukset",
+    "allForms": "Kaikki lomakkeet",
+    "allPages": "Kaikki sivut",
+    "allDomains": "Kaikki verkkotunnukset",
+    "selectForm": "Valitse lomake",
+    "selectPage": "Valitse sivu",
+    "selectDomain": "Valitse verkkotunnus"
+  }
+}

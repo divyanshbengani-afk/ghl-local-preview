@@ -1,0 +1,103 @@
+{
+  "common" : {
+    "save" : "Sauvegarder",
+    "cancel" : "Annuler",
+    "lastUpdated" : "Dernière mise à jour",
+    "add" : "Ajouter",
+    "domain" : "Domaine",
+    "edit" : "Modifier",
+    "delete" : "Supprimer",
+    "name" : "Nom",
+    "step" : "Étape {stepNumber}",
+    "proceed" : "Poursuivre",
+    "generate" : "Générer",
+    "generating" : "Génération en cours…",
+    "saving" : "Sauvegarde en cours…",
+    "adding" : "Ajout en cours…",
+    "back" : "Retour",
+    "emptyText" : "Ooh…c'est vide ici!",
+    "noFunnelLookupsFound" : "Recherches en entonnoir introuvables!",
+    "okay" : "D'accord",
+    "linking" : "Connexion en cours…",
+    "linkDomain" : "Lier le domaine",
+    "clearSearch" : "Effacer la recherche",
+    "noDomainsFound" : "Aucun domaine trouvé",
+    "emptySearchText" : "Votre recherche « {searchTerm} » ne correspond à aucun domaine. Veuillez réessayer."
+  },
+  "header" : {
+    "domains" : "Domaines",
+    "addNewDomain" : "Ajouter un nouveau domaine",
+    "needHelp" : "Vous avez besoin d'aide pour configurer le domaine?"
+  },
+  "modals" : {
+    "addDomain" : "Ajouter un domaine",
+    "addYourOwnDomain" : "Ajoutez votre propre domaine",
+    "robotsTxtCode" : "Code robots.txt",
+    "needHelpConfiguring" : "Vous avez besoin d'aide pour configurer le domaine racine?",
+    "watchThisVideo" : "Regarder cette vidéo explicative",
+    "addDomainNote" : "Note : veuillez vous assurer d’avoir un enregistrement A pointant vers <code>{serverIPAddress}</code> ou un enregistrement CNAME pointant vers <code>{cnameRedirectURL}</code> pour <code>{subDomain}</code> dans le domaine ({rootDomain}).",
+    "defaultPage" : "Page par défaut",
+    "setDefault404" : "Définir la page d'erreur 404 par défaut",
+    "selectDefaultPage" : "Sélectionner une page pour l'URL source",
+    "xmlSiteMap" : "Plan du site Web XML",
+    "selectFunnelForSiteMap" : "Sélectionnez les entonnoirs que vous souhaitez ajouter au plan du site Web XML.",
+    "customXmlSitemap" : "Plan du site Web XML personnalisé",
+    "addNew" : "Ajouter nouveau",
+    "doYouWantToDelete" : "Voulez-vous supprimer {item}?",
+    "urlsUpdated" : "Certaines des URL de l'entonnoir peuvent avoir été mises à jour en raison d'URL en double.",
+    "xmlSuccessText" : "Vous avez maintenant créé un site Web XML pour ce domaine, destiné à être utilisé par les moteurs de recherche. Vous pouvez découvrir plus de détails sur",
+    "domainAddedSuccessFully" : "Félicitations! Vous pouvez maintenant connecter {domainUrl} à un Produit",
+    "linkDomainWithFunnel" : "Lier le domaine à l'entonnoir",
+    "selectDefaultFunnelStep" : "Définir l'étape d'entonnoir par défaut",
+    "additionalOptions" : "Options supplémentaires",
+    "redirectModalText" : "Ce domaine a des URL de redirection qui lui sont liées. Veuillez supprimer les redirections avant de supprimer le domaine.",
+    "takeMeToRedirects" : "Emmenez-moi à la page Redirections",
+    "customPath" : "Chemin d'accès personnalisé",
+    "lastModified" : "Dernière modification",
+    "defaultPageInfo" : "Précisez la page vers laquelle vos visiteurs seront redirigés lorsqu'ils accèderont au chemin racine du domaine.",
+    "defaultErrorPageInfo" : "Précisez la page vers laquelle vos visiteurs seront redirigés lorsqu'ils accèderont à une URL non valide sur votre domaine.",
+    "customPathDefaultValue" : "test_path?item=123"
+  },
+  "placeHolders" : {
+    "searchForDomain" : "Recherche de domaines",
+    "addDomainPlaceHolder" : "www.mywebsite.com",
+    "addRobotsTxtCode" : "Ajouter le code robots.txt pour ce domaine",
+    "selectErrorPage" : "Sélectionner une page d'erreur pour l'URL source",
+    "selectFunnelForDomain" : "Sélectionner un entonnoir pour le domaine",
+    "selectDefaultFunnelStepForDomain" : "Sélectionner l'étape de l'entonnoir par défaut pour le domaine",
+    "selectErrorPageForDomain" : "Sélectionner la page d'erreur 404 par défaut pour le domaine",
+    "customPathExample" : "test_path?item1234"
+  },
+  "warning" : {
+    "requestInProgress" : "Demande en cours…",
+    "regexRedirectExists" : "Ce domaine est redirigé vers {domain}"
+  },
+  "errors" : {
+    "urlInvalid" : "L’URL ne semble pas valide",
+    "somethingWentWrong" : "Une erreur s’est produite lors de la suppression du domaine!",
+    "domainNameLimitError" : "Le nom de domaine ne peut pas dépasser 63 caractères!",
+    "domainAlreadyExists" : "Un domaine avec le même nom existe déjà!",
+    "domainAlreadyExistsInOtherLocation" : "Un domaine avec le même nom existe déjà pour un autre compte!",
+    "attachDomainFailed" : "Échec de l’attachement du domaine!",
+    "cNameNotFound" : "Impossible de trouver un enregistrement CNAME/A pointant {subdomain} vers {cnameRedirectURL}/{serverIPAddress}",
+    "invalidDomain" : "Domaine invalide!"
+  },
+  "aria" : {
+    "domainsList" : "Liste des domaines",
+    "deleteDomainConfirmation" : "Confirmation de suppression du domaine",
+    "modalActions" : "Actions modales",
+    "customXmlSitemapMappings" : "Mappages personnalités de plan du site Web XML",
+    "editCustomPath" : "Modifier le chemin d’accès personnalisé",
+    "selectPage" : "Sélectionnez {pageName}"
+  },
+  "migrations" : {
+    "header" : "La migration est recommandée pour ce domaine",
+    "listBenefits" : "Voici quelques avantages :",
+    "benefit1" : "Les entonnoirs et les sites Web sont maintenant 15 % plus rapides qu'avant.",
+    "benefit2" : "Meilleure mise en cache des pages, prévention simple des attaques DDoS.",
+    "benefit3" : "Plus de fonctionnalités de sécurité ajoutées.",
+    "info" : "Migration nécessaire",
+    "button" : "Migrer le domaine",
+    "setupInstruction" : "Instructions de configuration"
+  }
+}

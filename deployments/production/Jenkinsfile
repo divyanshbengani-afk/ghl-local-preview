@@ -1,0 +1,14 @@
+def appList = [
+    [ appName: "funnel-website", type: "module-federated", team: "leadgen", nodeVersion: "node-20"],
+    [ appName: "funnel-website-domains", type: "module-federated", team: "leadgen", nodeVersion: "node-20"],
+    [ appName: "domain-reselling", type: "module-federated", team: "leadgen", nodeVersion: "node-20"],
+    [ appName: "funnel-website-redirect", type: "module-federated", team: "leadgen", nodeVersion: "node-20"],
+    [ appName: "funnel-website-domain-connect", type: "module-federated", team: "leadgen", nodeVersion: "node-20"],
+    [ appName: "ecommerce", type: "module-federated", team: "leadgen", nodeVersion: "node-20"],
+    [ appName: "funnel-website-analytics", type: "module-federated", team: "leadgen", nodeVersion: "node-20"]
+]
+
+deployFrontendApp(
+    paramList: appList,
+    repoName: "ghl-funnel-website"
+)

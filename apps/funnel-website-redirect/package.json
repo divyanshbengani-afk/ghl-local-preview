@@ -1,0 +1,61 @@
+{
+  "name": "ghl-funnel-website-redirect",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "NODE_ENV=development rsbuild dev --env mode=development",
+    "serve": "serve dist -p 5001 --cors='*'",
+    "staging-build": "yarn clean && NODE_ENV=staging rsbuild build --mode production --env mode=staging",
+    "staging-deploy": "gsutil -h \"Cache-Control:no-store, max-age=0,no-transform\" cp -r -Z dist/* gs://micro-apps-staging/leadgen/funnel-website-redirect",
+    "deploy": "gsutil -h \"Cache-Control:no-store, max-age=0,no-transform\" cp -r -Z dist/* gs://micro-apps/leadgen/funnel-website-redirect",
+    "build": "yarn clean && NODE_ENV=production rsbuild build --mode production --env mode=production",
+    "beta-build": "yarn clean && NODE_ENV=beta rsbuild build --mode production --env mode=production",
+    "clean": "rm -rf dist",
+    "lint": "eslint . --fix",
+    "format": "prettier . --write",
+    "interop-build": "yarn clean && NODE_ENV=interop rsbuild build --mode production --env mode=interop",
+    "build:analyze": "ANALYZE=true yarn build && bundle-metrics",
+    "build-staging:analyze": "ANALYZE=true yarn staging-build && bundle-metrics"
+  },
+  "dependencies": {
+    "@gohighlevel/ghl-icons": "^1.0.21",
+    "@gohighlevel/ghl-module-federation-plugin": "^1.0.16",
+    "@gohighlevel/ghl-ui": "^0.3.58",
+    "@sentry/webpack-plugin": "^2.21.1",
+    "@vue/compiler-sfc": "^3.2.45",
+    "axios": "^1.13.2",
+    "dayjs": "^1.11.7",
+    "lodash": "^4.17.21",
+    "vue": "^3.2.45",
+    "vue-i18n": "^9.2.2",
+    "vue-router": "4.5.0"
+  },
+  "devDependencies": {
+    "@platform-ui/bundle-metrics": "1.1.2",
+    "@platform-ui/rsbuild-config-wrapper": "^0.1.4",
+    "@rsbuild/core": "^1.6.7",
+    "@vitejs/plugin-vue": "^4.0.0",
+    "@vue/cli-plugin-babel": "^5.0.8",
+    "autoprefixer": "^10.4.13",
+    "css-loader": "^6.7.3",
+    "dotenv": "^16.0.3",
+    "file-loader": "^6.2.0",
+    "postcss": "^8.4.20",
+    "postcss-loader": "^7.0.2",
+    "style-loader": "^3.3.1",
+    "tailwindcss": "^3.2.4",
+    "ts-loader": "^9.4.2",
+    "typescript": "^4.9.4",
+    "url-loader": "^4.1.1",
+    "vite": "^4.0.0",
+    "vue-loader": "^17.0.1",
+    "vue-tsc": "^1.0.11"
+  },
+  "main": "index.js",
+  "license": "MIT",
+  "packageManager": "yarn@1.22.19",
+  "volta": {
+    "yarn": "1.22.19",
+    "node": "20.11.1"
+  }
+}
